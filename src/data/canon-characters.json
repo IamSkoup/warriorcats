@@ -1,0 +1,9298 @@
+[
+  {
+    "id": "firestar",
+    "names": [
+      "Рыжик",
+      "Огонёк",
+      "Огнегрив",
+      "Огнезвёзд"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#dc6728",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#87c668",
+      "eye2": "#87c668",
+      "ear": 1,
+      "tail": 1,
+      "build": 0.84,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Кот с ярким рыжим мехом и зелёными глазами, стройный и подвижный"
+    },
+    "personality": {
+      "trait": "любопытный, смелый, сострадательный",
+      "kind": 45,
+      "brave": 88,
+      "patience": 45,
+      "ambition": 45,
+      "social": 45,
+      "caution": 45,
+      "independent": 45,
+      "traditional": 45,
+      "diplomacy": 45
+    },
+    "knownRelations": [
+      {
+        "id": "princess",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "bluestar",
+        "type": "mentor",
+        "era": 1,
+        "hidden": false,
+        "trust": 72,
+        "respect": 92,
+        "affection": 73
+      },
+      {
+        "id": "cinderpelt",
+        "type": "student",
+        "era": 1,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "cloudtail",
+        "type": "student",
+        "era": 2,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "brambleclaw",
+        "type": "student",
+        "era": 2,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "smudge",
+        "type": "friend",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "graystripe",
+        "type": "friend",
+        "era": 1,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "onewhisker",
+        "type": "friend",
+        "era": 1,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "ravenpaw",
+        "type": "friend",
+        "era": 1,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "sandstorm",
+        "type": "friend",
+        "era": 2,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "tigerstar_1",
+        "type": "rival",
+        "era": 1,
+        "hidden": false,
+        "trust": 13,
+        "respect": 60,
+        "affection": 4
+      },
+      {
+        "id": "sandstorm",
+        "type": "mate",
+        "era": 3,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Кот с ярким рыжим мехом и зелёными глазами, стройный и подвижный",
+        "type": "identity"
+      },
+      {
+        "id": "princess",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "bluestar",
+        "type": "mentor",
+        "era": 1,
+        "hidden": false
+      },
+      {
+        "id": "cinderpelt",
+        "type": "student",
+        "era": 1,
+        "hidden": false
+      },
+      {
+        "id": "cloudtail",
+        "type": "student",
+        "era": 2,
+        "hidden": false
+      },
+      {
+        "id": "brambleclaw",
+        "type": "student",
+        "era": 2,
+        "hidden": false
+      },
+      {
+        "id": "smudge",
+        "type": "friend",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "graystripe",
+        "type": "friend",
+        "era": 1,
+        "hidden": false
+      },
+      {
+        "id": "onewhisker",
+        "type": "friend",
+        "era": 1,
+        "hidden": false
+      },
+      {
+        "id": "ravenpaw",
+        "type": "friend",
+        "era": 1,
+        "hidden": false
+      },
+      {
+        "id": "sandstorm",
+        "type": "friend",
+        "era": 2,
+        "hidden": false
+      },
+      {
+        "id": "tigerstar_1",
+        "type": "rival",
+        "era": 1,
+        "hidden": false
+      },
+      {
+        "id": "sandstorm",
+        "type": "mate",
+        "era": 3,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 30,
+      "heal": 5,
+      "swim": 13,
+      "combat": 67.76,
+      "diplomacy": 45
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Рыжик",
+        "role": "P",
+        "clan": 5,
+        "age": 5,
+        "estimated": true
+      },
+      {
+        "name": "Огнегрив",
+        "role": "W",
+        "clan": 0,
+        "age": 10,
+        "estimated": true
+      },
+      {
+        "name": "Огнезвёзд",
+        "role": "L",
+        "clan": 0,
+        "age": 30,
+        "estimated": true
+      },
+      {
+        "name": "Огнезвёзд",
+        "role": "L",
+        "clan": 0,
+        "age": 49,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "котёнок",
+      "подросток",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "graystripe",
+    "names": [
+      "Клубок",
+      "Крутобок"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#84878c",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#edcf62",
+      "eye2": "#edcf62",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1.13,
+      "hair": 1.23,
+      "fluff": 1.2,
+      "muzzle": 1,
+      "detail": "Крупный пушистый серый кот, тёмная полоса вдоль спины, жёлтые глаза"
+    },
+    "personality": {
+      "trait": "общительный, шутливый, эмоциональный, преданный друзьям, временами импульсивный",
+      "kind": 62,
+      "brave": 62,
+      "patience": 62,
+      "ambition": 62,
+      "social": 88,
+      "caution": 62,
+      "independent": 62,
+      "traditional": 62,
+      "diplomacy": 62
+    },
+    "knownRelations": [
+      {
+        "id": "stormfur",
+        "type": "child",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "feathertail",
+        "type": "child",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "lionheart",
+        "type": "mentor",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 92,
+        "affection": 73
+      },
+      {
+        "id": "brackenfur",
+        "type": "student",
+        "era": 1,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "firestar",
+        "type": "friend",
+        "era": 1,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "ravenpaw",
+        "type": "friend",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Крупный пушистый серый кот, тёмная полоса вдоль спины, жёлтые глаза",
+        "type": "identity"
+      },
+      {
+        "id": "stormfur",
+        "type": "child",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "feathertail",
+        "type": "child",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "lionheart",
+        "type": "mentor",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "brackenfur",
+        "type": "student",
+        "era": 1,
+        "hidden": false
+      },
+      {
+        "id": "firestar",
+        "type": "friend",
+        "era": 1,
+        "hidden": false
+      },
+      {
+        "id": "ravenpaw",
+        "type": "friend",
+        "era": 0,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 43,
+      "heal": 5,
+      "swim": 13,
+      "combat": 47.74,
+      "diplomacy": 62
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Клубок",
+        "role": "A",
+        "clan": 0,
+        "age": 6,
+        "estimated": true
+      },
+      {
+        "name": "Крутобок",
+        "role": "W",
+        "clan": 0,
+        "age": 11,
+        "estimated": true
+      },
+      {
+        "name": "Крутобок",
+        "role": "W",
+        "clan": 0,
+        "age": 31,
+        "estimated": true
+      },
+      {
+        "name": "Крутобок",
+        "role": "D",
+        "clan": 0,
+        "age": 50,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "подросток",
+      "подросток",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "bluestar",
+    "names": [
+      "Синяя Звезда"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#8095aa",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": "#bec9d8",
+      "tailColor": null,
+      "eye": "#63bde3",
+      "eye2": "#63bde3",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Взрослая серо-голубая кошка, голубые глаза, посеребрённая морда"
+    },
+    "personality": {
+      "trait": "решительная, мудрая, строгая, способна довериться чужаку, хотя тяжёлые события могут сделать её подозрительной",
+      "kind": 22,
+      "brave": 88,
+      "patience": 59,
+      "ambition": 59,
+      "social": 59,
+      "caution": 88,
+      "independent": 59,
+      "traditional": 59,
+      "diplomacy": 88
+    },
+    "knownRelations": [
+      {
+        "id": "mistyfoot",
+        "type": "child",
+        "era": 0,
+        "hidden": true,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "stonefur",
+        "type": "child",
+        "era": 0,
+        "hidden": true,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "firestar",
+        "type": "student",
+        "era": 1,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "whitestorm",
+        "type": "friend",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Взрослая серо-голубая кошка, голубые глаза, посеребрённая морда",
+        "type": "identity"
+      },
+      {
+        "id": "mistyfoot",
+        "type": "child",
+        "era": 0,
+        "hidden": true
+      },
+      {
+        "id": "stonefur",
+        "type": "child",
+        "era": 0,
+        "hidden": true
+      },
+      {
+        "id": "firestar",
+        "type": "student",
+        "era": 1,
+        "hidden": false
+      },
+      {
+        "id": "whitestorm",
+        "type": "friend",
+        "era": 0,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 56,
+      "heal": 5,
+      "swim": 13,
+      "combat": 67.76,
+      "diplomacy": 88
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "byEra": [
+      {
+        "name": "Синяя Звезда",
+        "role": "L",
+        "clan": 0,
+        "age": 76,
+        "estimated": true
+      },
+      {
+        "name": "Синяя Звезда",
+        "role": "L",
+        "clan": 0,
+        "age": 81,
+        "estimated": true
+      },
+      null,
+      null
+    ],
+    "passed": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      null,
+      null
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "tigerstar_1",
+    "names": [
+      "Коготь",
+      "Звездоцап"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#573a29",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1.13,
+      "hair": 1.23,
+      "fluff": 1.2,
+      "muzzle": 1,
+      "detail": "Очень большой тёмно-бурый полосатый кот с янтарными глазами и густой шерстью"
+    },
+    "personality": {
+      "trait": "честолюбив, расчётлив, властен, предубеждён против домашних котов, умеет демонстрировать показную преданность",
+      "kind": 56,
+      "brave": 56,
+      "patience": 56,
+      "ambition": 88,
+      "social": 56,
+      "caution": 56,
+      "independent": 56,
+      "traditional": 56,
+      "diplomacy": 22
+    },
+    "knownRelations": [
+      {
+        "id": "brambleclaw",
+        "type": "child",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "tawnypelt",
+        "type": "child",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "ravenpaw",
+        "type": "student",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "darkstripe",
+        "type": "friend",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "firestar",
+        "type": "rival",
+        "era": 1,
+        "hidden": false,
+        "trust": 13,
+        "respect": 60,
+        "affection": 4
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Очень большой тёмно-бурый полосатый кот с янтарными глазами и густой шерстью",
+        "type": "identity"
+      },
+      {
+        "id": "brambleclaw",
+        "type": "child",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "tawnypelt",
+        "type": "child",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "ravenpaw",
+        "type": "student",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "darkstripe",
+        "type": "friend",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "firestar",
+        "type": "rival",
+        "era": 1,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 31,
+      "heal": 5,
+      "swim": 13,
+      "combat": 43.120000000000005,
+      "diplomacy": 22
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "byEra": [
+      {
+        "name": "Коготь",
+        "role": "W",
+        "clan": 0,
+        "age": 48,
+        "estimated": true
+      },
+      {
+        "name": "Коготь",
+        "role": "D",
+        "clan": 0,
+        "age": 53,
+        "estimated": true
+      },
+      {
+        "name": "Звездоцап",
+        "role": "L",
+        "clan": 1,
+        "age": 73,
+        "estimated": true
+      },
+      null
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "взрослый",
+      null
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "ravenpaw",
+    "names": [
+      "Горелый"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#28262b",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": "#f3efe5",
+      "paws": null,
+      "face": null,
+      "tailColor": "#ded9cf",
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 0.84,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Худощавый чёрный кот с белыми отметинами на груди и конце хвоста"
+    },
+    "personality": {
+      "trait": "внимательный, осторожный, миролюбивый, тревожится рядом со строгим наставником когтем",
+      "kind": 53,
+      "brave": 22,
+      "patience": 53,
+      "ambition": 53,
+      "social": 53,
+      "caution": 97,
+      "independent": 53,
+      "traditional": 53,
+      "diplomacy": 53
+    },
+    "knownRelations": [
+      {
+        "id": "tigerstar_1",
+        "type": "mentor",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 92,
+        "affection": 73
+      },
+      {
+        "id": "graystripe",
+        "type": "friend",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "firestar",
+        "type": "friend",
+        "era": 1,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "barley",
+        "type": "friend",
+        "era": 1,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Худощавый чёрный кот с белыми отметинами на груди и конце хвоста",
+        "type": "identity"
+      },
+      {
+        "id": "tigerstar_1",
+        "type": "mentor",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "graystripe",
+        "type": "friend",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "firestar",
+        "type": "friend",
+        "era": 1,
+        "hidden": false
+      },
+      {
+        "id": "barley",
+        "type": "friend",
+        "era": 1,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 44,
+      "heal": 5,
+      "swim": 13,
+      "combat": 16.94,
+      "diplomacy": 53
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Горелый",
+        "role": "A",
+        "clan": 0,
+        "age": 7,
+        "estimated": true
+      },
+      {
+        "name": "Горелый",
+        "role": "O",
+        "clan": 4,
+        "age": 12,
+        "estimated": true
+      },
+      {
+        "name": "Горелый",
+        "role": "O",
+        "clan": 4,
+        "age": 32,
+        "estimated": true
+      },
+      {
+        "name": "Горелый",
+        "role": "O",
+        "clan": 4,
+        "age": 51,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "подросток",
+      "взрослый",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "lionheart",
+    "names": [
+      "Львиногрив"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#c18c4d",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1.23,
+      "fluff": 1.2,
+      "muzzle": 1,
+      "detail": "Золотистый полосатый кот с особенно густой шерстью вокруг шеи"
+    },
+    "personality": {
+      "trait": "терпеливый, открытый, уверенный и заботливый наставник клубка",
+      "kind": 88,
+      "brave": 50,
+      "patience": 88,
+      "ambition": 50,
+      "social": 50,
+      "caution": 50,
+      "independent": 50,
+      "traditional": 50,
+      "diplomacy": 50
+    },
+    "knownRelations": [
+      {
+        "id": "graystripe",
+        "type": "student",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Золотистый полосатый кот с особенно густой шерстью вокруг шеи",
+        "type": "identity"
+      },
+      {
+        "id": "graystripe",
+        "type": "student",
+        "era": 0,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 57,
+      "heal": 5,
+      "swim": 13,
+      "combat": 38.5,
+      "diplomacy": 50
+    },
+    "availabilityByEra": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "byEra": [
+      {
+        "name": "Львиногрив",
+        "role": "W",
+        "clan": 0,
+        "age": 53,
+        "estimated": true
+      },
+      null,
+      null,
+      null
+    ],
+    "passed": [
+      false,
+      true,
+      true,
+      true
+    ],
+    "category": [
+      "взрослый",
+      null,
+      null,
+      null
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "redtail",
+    "names": [
+      "Ярохвост"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#58392b",
+      "second": "#cd662c",
+      "pattern": 3,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": "#c35829",
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1.13,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Небольшой черепаховый кот, ярко-рыжий хвост"
+    },
+    "personality": {
+      "trait": "храбрый, рассудительный, ответственный",
+      "kind": 47,
+      "brave": 88,
+      "patience": 88,
+      "ambition": 47,
+      "social": 47,
+      "caution": 47,
+      "independent": 47,
+      "traditional": 47,
+      "diplomacy": 88
+    },
+    "knownRelations": [
+      {
+        "id": "dustpelt",
+        "type": "student",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Небольшой черепаховый кот, ярко-рыжий хвост",
+        "type": "identity"
+      },
+      {
+        "id": "dustpelt",
+        "type": "student",
+        "era": 0,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 32,
+      "heal": 5,
+      "swim": 13,
+      "combat": 67.76,
+      "diplomacy": 88
+    },
+    "availabilityByEra": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "byEra": [
+      {
+        "name": "Ярохвост",
+        "role": "D",
+        "clan": 0,
+        "age": 45,
+        "estimated": true
+      },
+      null,
+      null,
+      null
+    ],
+    "passed": [
+      false,
+      true,
+      true,
+      true
+    ],
+    "category": [
+      "взрослый",
+      null,
+      null,
+      null
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "spottedleaf",
+    "names": [
+      "Пестролистая"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#58392b",
+      "second": "#cd662c",
+      "pattern": 3,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Изящная черепаховая кошка с тёмными, рыжими и светлыми пятнами, янтарные глаза"
+    },
+    "personality": {
+      "trait": "мягкая, внимательная, отзывчивая, серьёзно воспринимает знамения",
+      "kind": 88,
+      "brave": 64,
+      "patience": 64,
+      "ambition": 64,
+      "social": 64,
+      "caution": 64,
+      "independent": 64,
+      "traditional": 64,
+      "diplomacy": 64
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Изящная черепаховая кошка с тёмными, рыжими и светлыми пятнами, янтарные глаза",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 45,
+      "heal": 85,
+      "swim": 13,
+      "combat": 49.28,
+      "diplomacy": 64
+    },
+    "availabilityByEra": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "byEra": [
+      {
+        "name": "Пестролистая",
+        "role": "H",
+        "clan": 0,
+        "age": 32,
+        "estimated": true
+      },
+      null,
+      null,
+      null
+    ],
+    "passed": [
+      false,
+      true,
+      true,
+      true
+    ],
+    "category": [
+      "взрослый",
+      null,
+      null,
+      null
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "yellowfang",
+    "names": [
+      "Щербатая"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#535357",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 0.61,
+      "build": 1,
+      "size": 1,
+      "hair": 1.23,
+      "fluff": 1,
+      "muzzle": 0.8,
+      "detail": "Лохматая тёмно-серая кошка с короткой широкой мордой и оранжевыми глазами"
+    },
+    "personality": {
+      "trait": "ворчливая, прямолинейная, опытная и заботливая, хотя редко показывает мягкость открыто",
+      "kind": 88,
+      "brave": 61,
+      "patience": 61,
+      "ambition": 61,
+      "social": 61,
+      "caution": 61,
+      "independent": 61,
+      "traditional": 61,
+      "diplomacy": 61
+    },
+    "knownRelations": [
+      {
+        "id": "brokenstar",
+        "type": "child",
+        "era": 0,
+        "hidden": true,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "cinderpelt",
+        "type": "student",
+        "era": 2,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "runningnose",
+        "type": "student",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Лохматая тёмно-серая кошка с короткой широкой мордой и оранжевыми глазами",
+        "type": "identity"
+      },
+      {
+        "id": "brokenstar",
+        "type": "child",
+        "era": 0,
+        "hidden": true
+      },
+      {
+        "id": "cinderpelt",
+        "type": "student",
+        "era": 2,
+        "hidden": false
+      },
+      {
+        "id": "runningnose",
+        "type": "student",
+        "era": 0,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 58,
+      "heal": 85,
+      "swim": 13,
+      "combat": 46.97,
+      "diplomacy": 61
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "byEra": [
+      {
+        "name": "Щербатая",
+        "role": "O",
+        "clan": 4,
+        "age": 84,
+        "estimated": true
+      },
+      {
+        "name": "Щербатая",
+        "role": "H",
+        "clan": 0,
+        "age": 89,
+        "estimated": true
+      },
+      null,
+      null
+    ],
+    "passed": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      null,
+      null
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "sandstorm",
+    "names": [
+      "Горчица",
+      "Песчаная Буря"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#dca264",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#87c668",
+      "eye2": "#87c668",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Светло-рыжая кошка с бледными полосами и зелёными глазами"
+    },
+    "personality": {
+      "trait": "независимая, острая на язык, смелая, отличный охотник",
+      "kind": 58,
+      "brave": 88,
+      "patience": 58,
+      "ambition": 58,
+      "social": 58,
+      "caution": 58,
+      "independent": 92,
+      "traditional": 22,
+      "diplomacy": 58
+    },
+    "knownRelations": [
+      {
+        "id": "whitestorm",
+        "type": "mentor",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 92,
+        "affection": 73
+      },
+      {
+        "id": "firestar",
+        "type": "friend",
+        "era": 2,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "firestar",
+        "type": "mate",
+        "era": 3,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Светло-рыжая кошка с бледными полосами и зелёными глазами",
+        "type": "identity"
+      },
+      {
+        "id": "whitestorm",
+        "type": "mentor",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "firestar",
+        "type": "friend",
+        "era": 2,
+        "hidden": false
+      },
+      {
+        "id": "firestar",
+        "type": "mate",
+        "era": 3,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 33,
+      "heal": 5,
+      "swim": 13,
+      "combat": 67.76,
+      "diplomacy": 58
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Горчица",
+        "role": "A",
+        "clan": 0,
+        "age": 7,
+        "estimated": true
+      },
+      {
+        "name": "Горчица",
+        "role": "A",
+        "clan": 0,
+        "age": 9,
+        "estimated": true
+      },
+      {
+        "name": "Песчаная Буря",
+        "role": "W",
+        "clan": 0,
+        "age": 32,
+        "estimated": true
+      },
+      {
+        "name": "Песчаная Буря",
+        "role": "W",
+        "clan": 0,
+        "age": 51,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "подросток",
+      "подросток",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "whitestorm",
+    "names": [
+      "Буран"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#f3efe8",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#edcf62",
+      "eye2": "#edcf62",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1.13,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Большой белый кот с жёлтыми глазами"
+    },
+    "personality": {
+      "trait": "спокойный, благородный, рассудительный, поддерживает молодых воителей",
+      "kind": 55,
+      "brave": 55,
+      "patience": 88,
+      "ambition": 55,
+      "social": 55,
+      "caution": 55,
+      "independent": 55,
+      "traditional": 55,
+      "diplomacy": 88
+    },
+    "knownRelations": [
+      {
+        "id": "sandstorm",
+        "type": "student",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "bluestar",
+        "type": "friend",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Большой белый кот с жёлтыми глазами",
+        "type": "identity"
+      },
+      {
+        "id": "sandstorm",
+        "type": "student",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "bluestar",
+        "type": "friend",
+        "era": 0,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 46,
+      "heal": 5,
+      "swim": 13,
+      "combat": 42.35,
+      "diplomacy": 88
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "byEra": [
+      {
+        "name": "Буран",
+        "role": "W",
+        "clan": 0,
+        "age": 59,
+        "estimated": true
+      },
+      {
+        "name": "Буран",
+        "role": "W",
+        "clan": 0,
+        "age": 64,
+        "estimated": true
+      },
+      {
+        "name": "Буран",
+        "role": "D",
+        "clan": 0,
+        "age": 84,
+        "estimated": true
+      },
+      null
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "взрослый",
+      null
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "darkstripe",
+    "names": [
+      "Частокол"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#535357",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 0.61,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Короткошёрстный кот с тёмным серо-чёрным полосатым окрасом"
+    },
+    "personality": {
+      "trait": "подозрительный, язвительный, склонный поддерживать сильного и влиятельного лидера",
+      "kind": 22,
+      "brave": 52,
+      "patience": 52,
+      "ambition": 52,
+      "social": 52,
+      "caution": 88,
+      "independent": 52,
+      "traditional": 52,
+      "diplomacy": 52
+    },
+    "knownRelations": [
+      {
+        "id": "dustpelt",
+        "type": "student",
+        "era": 1,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "ferncloud",
+        "type": "student",
+        "era": 2,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "tigerstar_1",
+        "type": "friend",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Короткошёрстный кот с тёмным серо-чёрным полосатым окрасом",
+        "type": "identity"
+      },
+      {
+        "id": "dustpelt",
+        "type": "student",
+        "era": 1,
+        "hidden": false
+      },
+      {
+        "id": "ferncloud",
+        "type": "student",
+        "era": 2,
+        "hidden": false
+      },
+      {
+        "id": "tigerstar_1",
+        "type": "friend",
+        "era": 0,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 59,
+      "heal": 5,
+      "swim": 13,
+      "combat": 40.04,
+      "diplomacy": 52
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "byEra": [
+      {
+        "name": "Частокол",
+        "role": "W",
+        "clan": 0,
+        "age": 28,
+        "estimated": true
+      },
+      {
+        "name": "Частокол",
+        "role": "W",
+        "clan": 0,
+        "age": 33,
+        "estimated": true
+      },
+      {
+        "name": "Частокол",
+        "role": "W",
+        "clan": 0,
+        "age": 53,
+        "estimated": true
+      },
+      null
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "взрослый",
+      null
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "longtail",
+    "names": [
+      "Долгохвост"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#b69877",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1.22,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Светлый полосатый кот с контрастными тёмными полосами и длинным хвостом"
+    },
+    "personality": {
+      "trait": "гордый, резкий, поначалу враждебный к домашним котам",
+      "kind": 49,
+      "brave": 49,
+      "patience": 22,
+      "ambition": 88,
+      "social": 49,
+      "caution": 49,
+      "independent": 49,
+      "traditional": 49,
+      "diplomacy": 49
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Светлый полосатый кот с контрастными тёмными полосами и длинным хвостом",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 34,
+      "heal": 5,
+      "swim": 13,
+      "combat": 37.730000000000004,
+      "diplomacy": 49
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Долгохвост",
+        "role": "W",
+        "clan": 0,
+        "age": 16,
+        "estimated": true
+      },
+      {
+        "name": "Долгохвост",
+        "role": "W",
+        "clan": 0,
+        "age": 21,
+        "estimated": true
+      },
+      {
+        "name": "Долгохвост",
+        "role": "W",
+        "clan": 0,
+        "age": 41,
+        "estimated": true
+      },
+      {
+        "name": "Долгохвост",
+        "role": "E",
+        "clan": 0,
+        "age": 60,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "dustpelt",
+    "names": [
+      "Дымок",
+      "Дым"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#8d684c",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Бурый полосатый кот"
+    },
+    "personality": {
+      "trait": "сдержанный, прямой, иногда насмешливый, трудолюбивый, ценит правила и долг",
+      "kind": 46,
+      "brave": 46,
+      "patience": 46,
+      "ambition": 46,
+      "social": 22,
+      "caution": 46,
+      "independent": 46,
+      "traditional": 46,
+      "diplomacy": 46
+    },
+    "knownRelations": [
+      {
+        "id": "redtail",
+        "type": "mentor",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 92,
+        "affection": 73
+      },
+      {
+        "id": "darkstripe",
+        "type": "mentor",
+        "era": 1,
+        "hidden": false,
+        "trust": 72,
+        "respect": 92,
+        "affection": 73
+      },
+      {
+        "id": "ashfur",
+        "type": "student",
+        "era": 2,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Бурый полосатый кот",
+        "type": "identity"
+      },
+      {
+        "id": "redtail",
+        "type": "mentor",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "darkstripe",
+        "type": "mentor",
+        "era": 1,
+        "hidden": false
+      },
+      {
+        "id": "ashfur",
+        "type": "student",
+        "era": 2,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 47,
+      "heal": 5,
+      "swim": 13,
+      "combat": 35.42,
+      "diplomacy": 46
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Дымок",
+        "role": "A",
+        "clan": 0,
+        "age": 8,
+        "estimated": true
+      },
+      {
+        "name": "Дымок",
+        "role": "A",
+        "clan": 0,
+        "age": 10,
+        "estimated": true
+      },
+      {
+        "name": "Дым",
+        "role": "W",
+        "clan": 0,
+        "age": 33,
+        "estimated": true
+      },
+      {
+        "name": "Дым",
+        "role": "W",
+        "clan": 0,
+        "age": 52,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "подросток",
+      "подросток",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "cinderpelt",
+    "names": [
+      "Пепелюшка",
+      "Пепелица"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#535357",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#63bde3",
+      "eye2": "#63bde3",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Тёмно-серая кошка с голубыми глазами"
+    },
+    "personality": {
+      "trait": "жизнерадостная, любознательная, деятельная, упорная",
+      "kind": 63,
+      "brave": 63,
+      "patience": 63,
+      "ambition": 63,
+      "social": 63,
+      "caution": 63,
+      "independent": 63,
+      "traditional": 63,
+      "diplomacy": 63
+    },
+    "knownRelations": [
+      {
+        "id": "frostfur",
+        "type": "parent",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "brackenfur",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "brightheart",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "thornclaw",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "firestar",
+        "type": "mentor",
+        "era": 1,
+        "hidden": false,
+        "trust": 72,
+        "respect": 92,
+        "affection": 73
+      },
+      {
+        "id": "yellowfang",
+        "type": "mentor",
+        "era": 2,
+        "hidden": false,
+        "trust": 72,
+        "respect": 92,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Тёмно-серая кошка с голубыми глазами",
+        "type": "identity"
+      },
+      {
+        "id": "frostfur",
+        "type": "parent",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "brackenfur",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "brightheart",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "thornclaw",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "firestar",
+        "type": "mentor",
+        "era": 1,
+        "hidden": false
+      },
+      {
+        "id": "yellowfang",
+        "type": "mentor",
+        "era": 2,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 60,
+      "heal": 85,
+      "swim": 13,
+      "combat": 48.51,
+      "diplomacy": 63
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Пепелюшка",
+        "role": "K",
+        "clan": 0,
+        "age": 2,
+        "estimated": true
+      },
+      {
+        "name": "Пепелюшка",
+        "role": "A",
+        "clan": 0,
+        "age": 6,
+        "estimated": true
+      },
+      {
+        "name": "Пепелица",
+        "role": "H",
+        "clan": 0,
+        "age": 27,
+        "estimated": true
+      },
+      {
+        "name": "Пепелица",
+        "role": "H",
+        "clan": 0,
+        "age": 46,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "котёнок",
+      "подросток",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "brackenfur",
+    "names": [
+      "Папоротник",
+      "Бурый"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#c18c4d",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Золотисто-бурый полосатый кот"
+    },
+    "personality": {
+      "trait": "добродушный, надёжный, терпеливый",
+      "kind": 88,
+      "brave": 60,
+      "patience": 88,
+      "ambition": 60,
+      "social": 60,
+      "caution": 60,
+      "independent": 60,
+      "traditional": 60,
+      "diplomacy": 60
+    },
+    "knownRelations": [
+      {
+        "id": "frostfur",
+        "type": "parent",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "cinderpelt",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "brightheart",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "thornclaw",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "graystripe",
+        "type": "mentor",
+        "era": 1,
+        "hidden": false,
+        "trust": 72,
+        "respect": 92,
+        "affection": 73
+      },
+      {
+        "id": "tawnypelt",
+        "type": "student",
+        "era": 2,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Золотисто-бурый полосатый кот",
+        "type": "identity"
+      },
+      {
+        "id": "frostfur",
+        "type": "parent",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "cinderpelt",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "brightheart",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "thornclaw",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "graystripe",
+        "type": "mentor",
+        "era": 1,
+        "hidden": false
+      },
+      {
+        "id": "tawnypelt",
+        "type": "student",
+        "era": 2,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 35,
+      "heal": 5,
+      "swim": 13,
+      "combat": 46.2,
+      "diplomacy": 60
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Папоротник",
+        "role": "K",
+        "clan": 0,
+        "age": 2,
+        "estimated": true
+      },
+      {
+        "name": "Папоротник",
+        "role": "A",
+        "clan": 0,
+        "age": 6,
+        "estimated": true
+      },
+      {
+        "name": "Бурый",
+        "role": "W",
+        "clan": 0,
+        "age": 27,
+        "estimated": true
+      },
+      {
+        "name": "Бурый",
+        "role": "W",
+        "clan": 0,
+        "age": 46,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "котёнок",
+      "подросток",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "cloudtail",
+    "names": [
+      "Облачко",
+      "Белыш",
+      "Белохвост"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#f3efe8",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#63bde3",
+      "eye2": "#63bde3",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1.23,
+      "fluff": 1.2,
+      "muzzle": 1,
+      "detail": "Пушистый белый кот, голубые глаза"
+    },
+    "personality": {
+      "trait": "упрямый, смелый, независимый, скептически относится к традиционным верованиям",
+      "kind": 57,
+      "brave": 88,
+      "patience": 57,
+      "ambition": 57,
+      "social": 57,
+      "caution": 57,
+      "independent": 88,
+      "traditional": 88,
+      "diplomacy": 57
+    },
+    "knownRelations": [
+      {
+        "id": "princess",
+        "type": "parent",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "firestar",
+        "type": "mentor",
+        "era": 2,
+        "hidden": false,
+        "trust": 72,
+        "respect": 92,
+        "affection": 73
+      },
+      {
+        "id": "brightheart",
+        "type": "friend",
+        "era": 2,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "brightheart",
+        "type": "mate",
+        "era": 3,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Пушистый белый кот, голубые глаза",
+        "type": "identity"
+      },
+      {
+        "id": "princess",
+        "type": "parent",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "firestar",
+        "type": "mentor",
+        "era": 2,
+        "hidden": false
+      },
+      {
+        "id": "brightheart",
+        "type": "friend",
+        "era": 2,
+        "hidden": false
+      },
+      {
+        "id": "brightheart",
+        "type": "mate",
+        "era": 3,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 48,
+      "heal": 5,
+      "swim": 13,
+      "combat": 67.76,
+      "diplomacy": 57
+    },
+    "availabilityByEra": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "byEra": [
+      null,
+      null,
+      {
+        "name": "Белохвост",
+        "role": "W",
+        "clan": 0,
+        "age": 16,
+        "estimated": true
+      },
+      {
+        "name": "Белохвост",
+        "role": "W",
+        "clan": 0,
+        "age": 35,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      null,
+      null,
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "brightheart",
+    "names": [
+      "Весняночка",
+      "Веснянка",
+      "Безликая",
+      "Яролика"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#eee9de",
+      "second": "#cd662c",
+      "pattern": 2,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Белая кошка с рыжими пятнами"
+    },
+    "personality": {
+      "trait": "добрая, решительная, отзывчивая, не склонна сдаваться",
+      "kind": 88,
+      "brave": 88,
+      "patience": 54,
+      "ambition": 54,
+      "social": 54,
+      "caution": 54,
+      "independent": 54,
+      "traditional": 54,
+      "diplomacy": 54
+    },
+    "knownRelations": [
+      {
+        "id": "frostfur",
+        "type": "parent",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "cinderpelt",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "brackenfur",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "thornclaw",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "cloudtail",
+        "type": "friend",
+        "era": 2,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "cloudtail",
+        "type": "mate",
+        "era": 3,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Белая кошка с рыжими пятнами",
+        "type": "identity"
+      },
+      {
+        "id": "frostfur",
+        "type": "parent",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "cinderpelt",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "brackenfur",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "thornclaw",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "cloudtail",
+        "type": "friend",
+        "era": 2,
+        "hidden": false
+      },
+      {
+        "id": "cloudtail",
+        "type": "mate",
+        "era": 3,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 61,
+      "heal": 5,
+      "swim": 13,
+      "combat": 67.76,
+      "diplomacy": 54
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Весняночка",
+        "role": "K",
+        "clan": 0,
+        "age": 2,
+        "estimated": true
+      },
+      {
+        "name": "Весняночка",
+        "role": "K",
+        "clan": 0,
+        "age": 3,
+        "estimated": true
+      },
+      {
+        "name": "Безликая",
+        "role": "W",
+        "clan": 0,
+        "age": 27,
+        "estimated": true
+      },
+      {
+        "name": "Яролика",
+        "role": "W",
+        "clan": 0,
+        "age": 46,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "котёнок",
+      "котёнок",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "thornclaw",
+    "names": [
+      "Царапка",
+      "Терновник"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#c18c4d",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Золотисто-бурый полосатый кот"
+    },
+    "personality": {
+      "trait": "дисциплинированный, деятельный, консервативный, охотно участвует в патрулях",
+      "kind": 51,
+      "brave": 51,
+      "patience": 51,
+      "ambition": 51,
+      "social": 51,
+      "caution": 51,
+      "independent": 51,
+      "traditional": 88,
+      "diplomacy": 51
+    },
+    "knownRelations": [
+      {
+        "id": "frostfur",
+        "type": "parent",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "cinderpelt",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "brackenfur",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "brightheart",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "mousefur",
+        "type": "mentor",
+        "era": 2,
+        "hidden": false,
+        "trust": 72,
+        "respect": 92,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Золотисто-бурый полосатый кот",
+        "type": "identity"
+      },
+      {
+        "id": "frostfur",
+        "type": "parent",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "cinderpelt",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "brackenfur",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "brightheart",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "mousefur",
+        "type": "mentor",
+        "era": 2,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 36,
+      "heal": 5,
+      "swim": 13,
+      "combat": 39.27,
+      "diplomacy": 51
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Царапка",
+        "role": "K",
+        "clan": 0,
+        "age": 2,
+        "estimated": true
+      },
+      {
+        "name": "Царапка",
+        "role": "K",
+        "clan": 0,
+        "age": 3,
+        "estimated": true
+      },
+      {
+        "name": "Царапка",
+        "role": "A",
+        "clan": 0,
+        "age": 6,
+        "estimated": true
+      },
+      {
+        "name": "Терновник",
+        "role": "W",
+        "clan": 0,
+        "age": 46,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "котёнок",
+      "котёнок",
+      "подросток",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "swiftpaw",
+    "names": [
+      "Быстролап"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#28262b",
+      "second": "#eee8de",
+      "pattern": 4,
+      "belly": "#f3efe5",
+      "paws": "#f2ebe2",
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Чёрно-белый молодой кот"
+    },
+    "personality": {
+      "trait": "гордый, нетерпеливый, стремится заслужить признание",
+      "kind": 48,
+      "brave": 48,
+      "patience": 88,
+      "ambition": 88,
+      "social": 48,
+      "caution": 48,
+      "independent": 48,
+      "traditional": 48,
+      "diplomacy": 48
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Чёрно-белый молодой кот",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 49,
+      "heal": 5,
+      "swim": 13,
+      "combat": 36.96,
+      "diplomacy": 48
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "byEra": [
+      {
+        "name": "Быстролап",
+        "role": "K",
+        "clan": 0,
+        "age": 4,
+        "estimated": true
+      },
+      {
+        "name": "Быстролап",
+        "role": "A",
+        "clan": 0,
+        "age": 6,
+        "estimated": true
+      },
+      null,
+      null
+    ],
+    "passed": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "category": [
+      "котёнок",
+      "подросток",
+      null,
+      null
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "ashfur",
+    "names": [
+      "Уголёк"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#a6aeb4",
+      "second": "#37251e",
+      "pattern": 2,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#63bde3",
+      "eye2": "#63bde3",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Светло-серый кот с тёмными пятнами и синими глазами"
+    },
+    "personality": {
+      "trait": "деятельный, эмоциональный, чувствительный к оценке соплеменников",
+      "kind": 45,
+      "brave": 45,
+      "patience": 45,
+      "ambition": 45,
+      "social": 45,
+      "caution": 45,
+      "independent": 45,
+      "traditional": 45,
+      "diplomacy": 45
+    },
+    "knownRelations": [
+      {
+        "id": "brindleface",
+        "type": "parent",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "ferncloud",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "dustpelt",
+        "type": "mentor",
+        "era": 2,
+        "hidden": false,
+        "trust": 72,
+        "respect": 92,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Светло-серый кот с тёмными пятнами и синими глазами",
+        "type": "identity"
+      },
+      {
+        "id": "brindleface",
+        "type": "parent",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "ferncloud",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "dustpelt",
+        "type": "mentor",
+        "era": 2,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 62,
+      "heal": 5,
+      "swim": 13,
+      "combat": 34.65,
+      "diplomacy": 45
+    },
+    "availabilityByEra": [
+      false,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      null,
+      {
+        "name": "Уголёк",
+        "role": "K",
+        "clan": 0,
+        "age": 2,
+        "estimated": true
+      },
+      {
+        "name": "Уголёк",
+        "role": "A",
+        "clan": 0,
+        "age": 6,
+        "estimated": true
+      },
+      {
+        "name": "Уголёк",
+        "role": "W",
+        "clan": 0,
+        "age": 40,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      null,
+      "котёнок",
+      "подросток",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "ferncloud",
+    "names": [
+      "Тростинка"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#a6aeb4",
+      "second": "#37251e",
+      "pattern": 2,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#87c668",
+      "eye2": "#87c668",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Светло-серая кошка с тёмными пятнами и зелёными глазами"
+    },
+    "personality": {
+      "trait": "мягкая, заботливая, ценит семью",
+      "kind": 88,
+      "brave": 62,
+      "patience": 62,
+      "ambition": 62,
+      "social": 62,
+      "caution": 62,
+      "independent": 62,
+      "traditional": 62,
+      "diplomacy": 62
+    },
+    "knownRelations": [
+      {
+        "id": "brindleface",
+        "type": "parent",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "ashfur",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "darkstripe",
+        "type": "mentor",
+        "era": 2,
+        "hidden": false,
+        "trust": 72,
+        "respect": 92,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Светло-серая кошка с тёмными пятнами и зелёными глазами",
+        "type": "identity"
+      },
+      {
+        "id": "brindleface",
+        "type": "parent",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "ashfur",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "darkstripe",
+        "type": "mentor",
+        "era": 2,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 37,
+      "heal": 5,
+      "swim": 13,
+      "combat": 47.74,
+      "diplomacy": 62
+    },
+    "availabilityByEra": [
+      false,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      null,
+      {
+        "name": "Тростинка",
+        "role": "K",
+        "clan": 0,
+        "age": 2,
+        "estimated": true
+      },
+      {
+        "name": "Тростинка",
+        "role": "A",
+        "clan": 0,
+        "age": 6,
+        "estimated": true
+      },
+      {
+        "name": "Тростинка",
+        "role": "Q",
+        "clan": 0,
+        "age": 40,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      null,
+      "котёнок",
+      "подросток",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "mousefur",
+    "names": [
+      "Кисточка"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#8d684c",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 0.86,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Небольшая бурая кошка"
+    },
+    "personality": {
+      "trait": "независимая, резкая, практичная и верная племени",
+      "kind": 59,
+      "brave": 59,
+      "patience": 22,
+      "ambition": 59,
+      "social": 59,
+      "caution": 59,
+      "independent": 88,
+      "traditional": 22,
+      "diplomacy": 59
+    },
+    "knownRelations": [
+      {
+        "id": "thornclaw",
+        "type": "student",
+        "era": 2,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Небольшая бурая кошка",
+        "type": "identity"
+      },
+      {
+        "id": "thornclaw",
+        "type": "student",
+        "era": 2,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 50,
+      "heal": 5,
+      "swim": 13,
+      "combat": 45.43,
+      "diplomacy": 59
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Кисточка",
+        "role": "W",
+        "clan": 0,
+        "age": 24,
+        "estimated": true
+      },
+      {
+        "name": "Кисточка",
+        "role": "W",
+        "clan": 0,
+        "age": 29,
+        "estimated": true
+      },
+      {
+        "name": "Кисточка",
+        "role": "W",
+        "clan": 0,
+        "age": 49,
+        "estimated": true
+      },
+      {
+        "name": "Кисточка",
+        "role": "W",
+        "clan": 0,
+        "age": 68,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "runningwind",
+    "names": [
+      "Ветрогон"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#8d684c",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Подвижный полосатый кот"
+    },
+    "personality": {
+      "trait": "энергичный, общительный, предпочитает активные обязанности",
+      "kind": 56,
+      "brave": 56,
+      "patience": 56,
+      "ambition": 56,
+      "social": 88,
+      "caution": 56,
+      "independent": 56,
+      "traditional": 56,
+      "diplomacy": 56
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Подвижный полосатый кот",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 63,
+      "heal": 5,
+      "swim": 13,
+      "combat": 43.120000000000005,
+      "diplomacy": 56
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "byEra": [
+      {
+        "name": "Ветрогон",
+        "role": "W",
+        "clan": 0,
+        "age": 32,
+        "estimated": true
+      },
+      {
+        "name": "Ветрогон",
+        "role": "W",
+        "clan": 0,
+        "age": 37,
+        "estimated": true
+      },
+      null,
+      null
+    ],
+    "passed": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      null,
+      null
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "willowpelt",
+    "names": [
+      "Синеглазка"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#a6aeb4",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#63bde3",
+      "eye2": "#63bde3",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Светло-серая кошка с голубыми глазами"
+    },
+    "personality": {
+      "trait": "мягкая, ответственная, ориентирована на семью и благополучие племени",
+      "kind": 88,
+      "brave": 53,
+      "patience": 53,
+      "ambition": 53,
+      "social": 53,
+      "caution": 53,
+      "independent": 53,
+      "traditional": 53,
+      "diplomacy": 53
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Светло-серая кошка с голубыми глазами",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 38,
+      "heal": 5,
+      "swim": 13,
+      "combat": 40.81,
+      "diplomacy": 53
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "byEra": [
+      {
+        "name": "Синеглазка",
+        "role": "W",
+        "clan": 0,
+        "age": 34,
+        "estimated": true
+      },
+      {
+        "name": "Синеглазка",
+        "role": "W",
+        "clan": 0,
+        "age": 39,
+        "estimated": true
+      },
+      {
+        "name": "Синеглазка",
+        "role": "Q",
+        "clan": 0,
+        "age": 59,
+        "estimated": true
+      },
+      null
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "взрослый",
+      null
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "frostfur",
+    "names": [
+      "Белоснежка"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#f3efe8",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#63bde3",
+      "eye2": "#63bde3",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Белая кошка с голубыми глазами"
+    },
+    "personality": {
+      "trait": "заботливая, внимательная мать, способная настоять на своём",
+      "kind": 88,
+      "brave": 50,
+      "patience": 50,
+      "ambition": 50,
+      "social": 50,
+      "caution": 50,
+      "independent": 50,
+      "traditional": 50,
+      "diplomacy": 50
+    },
+    "knownRelations": [
+      {
+        "id": "cinderpelt",
+        "type": "child",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "brackenfur",
+        "type": "child",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "brightheart",
+        "type": "child",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "thornclaw",
+        "type": "child",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Белая кошка с голубыми глазами",
+        "type": "identity"
+      },
+      {
+        "id": "cinderpelt",
+        "type": "child",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "brackenfur",
+        "type": "child",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "brightheart",
+        "type": "child",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "thornclaw",
+        "type": "child",
+        "era": 0,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 51,
+      "heal": 5,
+      "swim": 13,
+      "combat": 38.5,
+      "diplomacy": 50
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Белоснежка",
+        "role": "Q",
+        "clan": 0,
+        "age": 37,
+        "estimated": true
+      },
+      {
+        "name": "Белоснежка",
+        "role": "Q",
+        "clan": 0,
+        "age": 42,
+        "estimated": true
+      },
+      {
+        "name": "Белоснежка",
+        "role": "W",
+        "clan": 0,
+        "age": 62,
+        "estimated": true
+      },
+      {
+        "name": "Белоснежка",
+        "role": "E",
+        "clan": 0,
+        "age": 81,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "goldenflower",
+    "names": [
+      "Златошейка"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#e8b677",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Кошка светло-рыжего окраса"
+    },
+    "personality": {
+      "trait": "заботливая, стойкая, предана детям",
+      "kind": 88,
+      "brave": 47,
+      "patience": 47,
+      "ambition": 47,
+      "social": 47,
+      "caution": 47,
+      "independent": 47,
+      "traditional": 47,
+      "diplomacy": 47
+    },
+    "knownRelations": [
+      {
+        "id": "brambleclaw",
+        "type": "child",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "tawnypelt",
+        "type": "child",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Кошка светло-рыжего окраса",
+        "type": "identity"
+      },
+      {
+        "id": "brambleclaw",
+        "type": "child",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "tawnypelt",
+        "type": "child",
+        "era": 0,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 64,
+      "heal": 5,
+      "swim": 13,
+      "combat": 36.19,
+      "diplomacy": 47
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Златошейка",
+        "role": "Q",
+        "clan": 0,
+        "age": 41,
+        "estimated": true
+      },
+      {
+        "name": "Златошейка",
+        "role": "Q",
+        "clan": 0,
+        "age": 46,
+        "estimated": true
+      },
+      {
+        "name": "Златошейка",
+        "role": "W",
+        "clan": 0,
+        "age": 66,
+        "estimated": true
+      },
+      {
+        "name": "Златошейка",
+        "role": "E",
+        "clan": 0,
+        "age": 85,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "brindleface",
+    "names": [
+      "Чернобурка"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#84878c",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Полосатая кошка с буро-серыми оттенками шерсти"
+    },
+    "personality": {
+      "trait": "дружелюбная, заботливая, спокойная",
+      "kind": 88,
+      "brave": 64,
+      "patience": 88,
+      "ambition": 64,
+      "social": 88,
+      "caution": 64,
+      "independent": 64,
+      "traditional": 64,
+      "diplomacy": 64
+    },
+    "knownRelations": [
+      {
+        "id": "ashfur",
+        "type": "child",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "ferncloud",
+        "type": "child",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Полосатая кошка с буро-серыми оттенками шерсти",
+        "type": "identity"
+      },
+      {
+        "id": "ashfur",
+        "type": "child",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "ferncloud",
+        "type": "child",
+        "era": 0,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 39,
+      "heal": 5,
+      "swim": 13,
+      "combat": 49.28,
+      "diplomacy": 64
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "byEra": [
+      {
+        "name": "Чернобурка",
+        "role": "W",
+        "clan": 0,
+        "age": 29,
+        "estimated": true
+      },
+      {
+        "name": "Чернобурка",
+        "role": "Q",
+        "clan": 0,
+        "age": 34,
+        "estimated": true
+      },
+      null,
+      null
+    ],
+    "passed": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      null,
+      null
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "speckletail",
+    "names": [
+      "Горностайка"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#e8b677",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Палевая полосатая кошка старшего возраста"
+    },
+    "personality": {
+      "trait": "строгая, заботливая, привыкшая к лагерным традициям",
+      "kind": 88,
+      "brave": 61,
+      "patience": 61,
+      "ambition": 61,
+      "social": 61,
+      "caution": 61,
+      "independent": 61,
+      "traditional": 88,
+      "diplomacy": 61
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Палевая полосатая кошка старшего возраста",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 52,
+      "heal": 5,
+      "swim": 13,
+      "combat": 46.97,
+      "diplomacy": 61
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Горностайка",
+        "role": "Q",
+        "clan": 0,
+        "age": 76,
+        "estimated": true
+      },
+      {
+        "name": "Горностайка",
+        "role": "Q",
+        "clan": 0,
+        "age": 81,
+        "estimated": true
+      },
+      {
+        "name": "Горностайка",
+        "role": "E",
+        "clan": 0,
+        "age": 101,
+        "estimated": true
+      },
+      {
+        "name": "Горностайка",
+        "role": "E",
+        "clan": 0,
+        "age": 120,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "старший",
+      "старший"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "halftail",
+    "names": [
+      "Куцехвост"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#8d684c",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 0.61,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Бурый полосатый пожилой кот с укороченным хвостом"
+    },
+    "personality": {
+      "trait": "опытный рассказчик, ценит внимание оруженосцев",
+      "kind": 58,
+      "brave": 58,
+      "patience": 58,
+      "ambition": 58,
+      "social": 58,
+      "caution": 58,
+      "independent": 58,
+      "traditional": 58,
+      "diplomacy": 58
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Бурый полосатый пожилой кот с укороченным хвостом",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 65,
+      "heal": 5,
+      "swim": 13,
+      "combat": 44.660000000000004,
+      "diplomacy": 58
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "byEra": [
+      {
+        "name": "Куцехвост",
+        "role": "E",
+        "clan": 0,
+        "age": 114,
+        "estimated": true
+      },
+      {
+        "name": "Куцехвост",
+        "role": "E",
+        "clan": 0,
+        "age": 119,
+        "estimated": true
+      },
+      null,
+      null
+    ],
+    "passed": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "category": [
+      "старший",
+      "старший",
+      null,
+      null
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "oneeye",
+    "names": [
+      "Кривуля"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#a6aeb4",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Пожилая светло-серая кошка"
+    },
+    "personality": {
+      "trait": "наблюдательная, прямолинейная, любит знакомую компанию",
+      "kind": 55,
+      "brave": 55,
+      "patience": 55,
+      "ambition": 55,
+      "social": 55,
+      "caution": 55,
+      "independent": 55,
+      "traditional": 55,
+      "diplomacy": 55
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Пожилая светло-серая кошка",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 40,
+      "heal": 5,
+      "swim": 13,
+      "combat": 42.35,
+      "diplomacy": 55
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "byEra": [
+      {
+        "name": "Кривуля",
+        "role": "E",
+        "clan": 0,
+        "age": 101,
+        "estimated": true
+      },
+      {
+        "name": "Кривуля",
+        "role": "E",
+        "clan": 0,
+        "age": 106,
+        "estimated": true
+      },
+      {
+        "name": "Кривуля",
+        "role": "E",
+        "clan": 0,
+        "age": 126,
+        "estimated": true
+      },
+      null
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "category": [
+      "старший",
+      "старший",
+      "старший",
+      null
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "brambleclaw",
+    "names": [
+      "Ежевичка",
+      "Ежевика"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#8d684c",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Бурый полосатый кот с янтарными глазами; внешне напоминает Когтя"
+    },
+    "personality": {
+      "trait": "старательный, гордый, стремится доказать, что его происхождение не определяет его поступки",
+      "kind": 52,
+      "brave": 52,
+      "patience": 52,
+      "ambition": 88,
+      "social": 52,
+      "caution": 52,
+      "independent": 52,
+      "traditional": 52,
+      "diplomacy": 52
+    },
+    "knownRelations": [
+      {
+        "id": "goldenflower",
+        "type": "parent",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "tigerstar_1",
+        "type": "parent",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "tawnypelt",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "firestar",
+        "type": "mentor",
+        "era": 2,
+        "hidden": false,
+        "trust": 72,
+        "respect": 92,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Бурый полосатый кот с янтарными глазами; внешне напоминает Когтя",
+        "type": "identity"
+      },
+      {
+        "id": "goldenflower",
+        "type": "parent",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "tigerstar_1",
+        "type": "parent",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "tawnypelt",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "firestar",
+        "type": "mentor",
+        "era": 2,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 53,
+      "heal": 5,
+      "swim": 13,
+      "combat": 40.04,
+      "diplomacy": 52
+    },
+    "availabilityByEra": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "byEra": [
+      null,
+      null,
+      {
+        "name": "Ежевика",
+        "role": "A",
+        "clan": 0,
+        "age": 11,
+        "estimated": true
+      },
+      {
+        "name": "Ежевика",
+        "role": "W",
+        "clan": 0,
+        "age": 28,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      null,
+      null,
+      "подросток",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "tawnypelt",
+    "names": [
+      "Рыжинка"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#8d684c",
+      "second": "#cd662c",
+      "pattern": 3,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#87c668",
+      "eye2": "#87c668",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Черепаховая кошка с зелёными глазами"
+    },
+    "personality": {
+      "trait": "самостоятельная, решительная, не любит, когда её судят по отцу",
+      "kind": 49,
+      "brave": 88,
+      "patience": 49,
+      "ambition": 49,
+      "social": 49,
+      "caution": 49,
+      "independent": 88,
+      "traditional": 49,
+      "diplomacy": 49
+    },
+    "knownRelations": [
+      {
+        "id": "goldenflower",
+        "type": "parent",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "tigerstar_1",
+        "type": "parent",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "brambleclaw",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "brackenfur",
+        "type": "mentor",
+        "era": 2,
+        "hidden": false,
+        "trust": 72,
+        "respect": 92,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Черепаховая кошка с зелёными глазами",
+        "type": "identity"
+      },
+      {
+        "id": "goldenflower",
+        "type": "parent",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "tigerstar_1",
+        "type": "parent",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "brambleclaw",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "brackenfur",
+        "type": "mentor",
+        "era": 2,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 66,
+      "heal": 5,
+      "swim": 13,
+      "combat": 67.76,
+      "diplomacy": 49
+    },
+    "availabilityByEra": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "byEra": [
+      null,
+      null,
+      {
+        "name": "Рыжинка",
+        "role": "A",
+        "clan": 0,
+        "age": 11,
+        "estimated": true
+      },
+      {
+        "name": "Рыжинка",
+        "role": "W",
+        "clan": 1,
+        "age": 28,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      null,
+      null,
+      "подросток",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "brokenstar",
+    "names": [
+      "Звездолом"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#573a29",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 0.61,
+      "build": 1.18,
+      "size": 1.13,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Массивный тёмно-бурый полосатый кот с длинной шерстью и коротким изогнутым хвостом"
+    },
+    "personality": {
+      "trait": "властный, жестокий, нетерпеливый, ставит силу выше благополучия соплеменников",
+      "kind": 22,
+      "brave": 46,
+      "patience": 88,
+      "ambition": 88,
+      "social": 46,
+      "caution": 46,
+      "independent": 46,
+      "traditional": 46,
+      "diplomacy": 22
+    },
+    "knownRelations": [
+      {
+        "id": "yellowfang",
+        "type": "parent",
+        "era": 0,
+        "hidden": true,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Массивный тёмно-бурый полосатый кот с длинной шерстью и коротким изогнутым хвостом",
+        "type": "identity"
+      },
+      {
+        "id": "yellowfang",
+        "type": "parent",
+        "era": 0,
+        "hidden": true
+      }
+    ],
+    "skillProfile": {
+      "hunt": 41,
+      "heal": 5,
+      "swim": 13,
+      "combat": 35.42,
+      "diplomacy": 22
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "byEra": [
+      {
+        "name": "Звездолом",
+        "role": "L",
+        "clan": 1,
+        "age": 45,
+        "estimated": true
+      },
+      {
+        "name": "Звездолом",
+        "role": "O",
+        "clan": 4,
+        "age": 50,
+        "estimated": true
+      },
+      null,
+      null
+    ],
+    "passed": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      null,
+      null
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "blackstar",
+    "names": [
+      "Чернопят",
+      "Чернозвёзд"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#eeeae1",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": "#221f23",
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1.13,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Крупный белый кот с чёрными лапами"
+    },
+    "personality": {
+      "trait": "сдержанный, суровый, дисциплинированный, упорный",
+      "kind": 22,
+      "brave": 63,
+      "patience": 63,
+      "ambition": 63,
+      "social": 22,
+      "caution": 63,
+      "independent": 63,
+      "traditional": 88,
+      "diplomacy": 22
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Крупный белый кот с чёрными лапами",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 54,
+      "heal": 5,
+      "swim": 13,
+      "combat": 48.51,
+      "diplomacy": 22
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Чернопят",
+        "role": "D",
+        "clan": 1,
+        "age": 37,
+        "estimated": true
+      },
+      {
+        "name": "Чернопят",
+        "role": "O",
+        "clan": 4,
+        "age": 42,
+        "estimated": true
+      },
+      {
+        "name": "Чернопят",
+        "role": "D",
+        "clan": 1,
+        "age": 62,
+        "estimated": true
+      },
+      {
+        "name": "Чернозвёзд",
+        "role": "L",
+        "clan": 1,
+        "age": 81,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "runningnose",
+    "names": [
+      "Мокроус"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#f3efe8",
+      "second": "#eee8de",
+      "pattern": 4,
+      "belly": "#f3efe5",
+      "paws": "#f2ebe2",
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1.13,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Небольшой серо-белый кот"
+    },
+    "personality": {
+      "trait": "терпеливый, преданный своему ремеслу, переживает за соплеменников",
+      "kind": 60,
+      "brave": 60,
+      "patience": 88,
+      "ambition": 60,
+      "social": 60,
+      "caution": 60,
+      "independent": 60,
+      "traditional": 60,
+      "diplomacy": 60
+    },
+    "knownRelations": [
+      {
+        "id": "yellowfang",
+        "type": "mentor",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 92,
+        "affection": 73
+      },
+      {
+        "id": "littlecloud",
+        "type": "student",
+        "era": 3,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Небольшой серо-белый кот",
+        "type": "identity"
+      },
+      {
+        "id": "yellowfang",
+        "type": "mentor",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "littlecloud",
+        "type": "student",
+        "era": 3,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 67,
+      "heal": 85,
+      "swim": 13,
+      "combat": 46.2,
+      "diplomacy": 60
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Мокроус",
+        "role": "H",
+        "clan": 1,
+        "age": 42,
+        "estimated": true
+      },
+      {
+        "name": "Мокроус",
+        "role": "H",
+        "clan": 1,
+        "age": 47,
+        "estimated": true
+      },
+      {
+        "name": "Мокроус",
+        "role": "H",
+        "clan": 1,
+        "age": 67,
+        "estimated": true
+      },
+      {
+        "name": "Мокроус",
+        "role": "E",
+        "clan": 1,
+        "age": 86,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "nightstar",
+    "names": [
+      "Черняк",
+      "Ночная Звезда"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#28262b",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Пожилой чёрный кот"
+    },
+    "personality": {
+      "trait": "добросовестный, заботливый, готов защищать племя от несправедливого руководства",
+      "kind": 88,
+      "brave": 57,
+      "patience": 57,
+      "ambition": 57,
+      "social": 57,
+      "caution": 57,
+      "independent": 57,
+      "traditional": 57,
+      "diplomacy": 57
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Пожилой чёрный кот",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 42,
+      "heal": 5,
+      "swim": 13,
+      "combat": 43.89,
+      "diplomacy": 57
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "byEra": [
+      {
+        "name": "Черняк",
+        "role": "E",
+        "clan": 1,
+        "age": 91,
+        "estimated": true
+      },
+      {
+        "name": "Ночная Звезда",
+        "role": "L",
+        "clan": 1,
+        "age": 96,
+        "estimated": true
+      },
+      null,
+      null
+    ],
+    "passed": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "category": [
+      "старший",
+      "старший",
+      null,
+      null
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "littlecloud",
+    "names": [
+      "Пёрышко"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#8d684c",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#63bde3",
+      "eye2": "#63bde3",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1.13,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Небольшой бурый полосатый кот, голубые глаза"
+    },
+    "personality": {
+      "trait": "отзывчивый, старательный, благодарный, любознательный",
+      "kind": 88,
+      "brave": 54,
+      "patience": 54,
+      "ambition": 54,
+      "social": 54,
+      "caution": 54,
+      "independent": 54,
+      "traditional": 54,
+      "diplomacy": 54
+    },
+    "knownRelations": [
+      {
+        "id": "runningnose",
+        "type": "mentor",
+        "era": 3,
+        "hidden": false,
+        "trust": 72,
+        "respect": 92,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Небольшой бурый полосатый кот, голубые глаза",
+        "type": "identity"
+      },
+      {
+        "id": "runningnose",
+        "type": "mentor",
+        "era": 3,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 55,
+      "heal": 85,
+      "swim": 13,
+      "combat": 41.58,
+      "diplomacy": 54
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Пёрышко",
+        "role": "A",
+        "clan": 1,
+        "age": 7,
+        "estimated": true
+      },
+      {
+        "name": "Пёрышко",
+        "role": "W",
+        "clan": 1,
+        "age": 12,
+        "estimated": true
+      },
+      {
+        "name": "Пёрышко",
+        "role": "W",
+        "clan": 1,
+        "age": 32,
+        "estimated": true
+      },
+      {
+        "name": "Пёрышко",
+        "role": "H",
+        "clan": 1,
+        "age": 51,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "подросток",
+      "взрослый",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "cinderfur",
+    "names": [
+      "Головня"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#84878c",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 0.84,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Худощавый серый кот"
+    },
+    "personality": {
+      "trait": "сдержанный, ответственный, привычный к племенным обязанностям",
+      "kind": 51,
+      "brave": 51,
+      "patience": 51,
+      "ambition": 51,
+      "social": 22,
+      "caution": 51,
+      "independent": 51,
+      "traditional": 51,
+      "diplomacy": 51
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Худощавый серый кот",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 30,
+      "heal": 5,
+      "swim": 13,
+      "combat": 39.27,
+      "diplomacy": 51
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "byEra": [
+      {
+        "name": "Головня",
+        "role": "W",
+        "clan": 1,
+        "age": 48,
+        "estimated": true
+      },
+      {
+        "name": "Головня",
+        "role": "D",
+        "clan": 1,
+        "age": 53,
+        "estimated": true
+      },
+      null,
+      null
+    ],
+    "passed": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      null,
+      null
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "boulder",
+    "names": [
+      "Валун"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#a6aeb4",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Серебристый полосатый кот, прежде жил вне племени"
+    },
+    "personality": {
+      "trait": "осторожный, опытный, хорошо понимает одиночек, предпочитает действовать практично",
+      "kind": 48,
+      "brave": 22,
+      "patience": 48,
+      "ambition": 48,
+      "social": 48,
+      "caution": 88,
+      "independent": 48,
+      "traditional": 48,
+      "diplomacy": 48
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Серебристый полосатый кот, прежде жил вне племени",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 43,
+      "heal": 5,
+      "swim": 13,
+      "combat": 16.94,
+      "diplomacy": 48
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Валун",
+        "role": "W",
+        "clan": 1,
+        "age": 42,
+        "estimated": true
+      },
+      {
+        "name": "Валун",
+        "role": "W",
+        "clan": 1,
+        "age": 47,
+        "estimated": true
+      },
+      {
+        "name": "Валун",
+        "role": "W",
+        "clan": 1,
+        "age": 67,
+        "estimated": true
+      },
+      {
+        "name": "Валун",
+        "role": "W",
+        "clan": 1,
+        "age": 86,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "clawface",
+    "names": [
+      "Царапан"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#8d684c",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Бурый кот с заметными старыми шрамами"
+    },
+    "personality": {
+      "trait": "суровый, склонный подчиняться жёстким приказам, конфликтный",
+      "kind": 22,
+      "brave": 45,
+      "patience": 45,
+      "ambition": 45,
+      "social": 45,
+      "caution": 45,
+      "independent": 45,
+      "traditional": 45,
+      "diplomacy": 22
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Бурый кот с заметными старыми шрамами",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 56,
+      "heal": 5,
+      "swim": 13,
+      "combat": 34.65,
+      "diplomacy": 22
+    },
+    "availabilityByEra": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "byEra": [
+      {
+        "name": "Царапан",
+        "role": "W",
+        "clan": 1,
+        "age": 38,
+        "estimated": true
+      },
+      null,
+      null,
+      null
+    ],
+    "passed": [
+      false,
+      true,
+      true,
+      true
+    ],
+    "category": [
+      "взрослый",
+      null,
+      null,
+      null
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "russetfur",
+    "names": [
+      "Ржавница"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#a34722",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Тёмно-рыжая кошка, бывшая бродяга"
+    },
+    "personality": {
+      "trait": "строгая, прямолинейная, самостоятельная, преданная племени",
+      "kind": 62,
+      "brave": 62,
+      "patience": 62,
+      "ambition": 62,
+      "social": 62,
+      "caution": 62,
+      "independent": 88,
+      "traditional": 62,
+      "diplomacy": 62
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Тёмно-рыжая кошка, бывшая бродяга",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 31,
+      "heal": 5,
+      "swim": 13,
+      "combat": 47.74,
+      "diplomacy": 62
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Ржавница",
+        "role": "W",
+        "clan": 1,
+        "age": 32,
+        "estimated": true
+      },
+      {
+        "name": "Ржавница",
+        "role": "W",
+        "clan": 1,
+        "age": 37,
+        "estimated": true
+      },
+      {
+        "name": "Ржавница",
+        "role": "W",
+        "clan": 1,
+        "age": 57,
+        "estimated": true
+      },
+      {
+        "name": "Ржавница",
+        "role": "D",
+        "clan": 1,
+        "age": 76,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "oakfur",
+    "names": [
+      "Дубок",
+      "Дубравник"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#8d684c",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#edcf62",
+      "eye2": "#edcf62",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1.13,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Небольшой бурый кот с жёлтыми глазами"
+    },
+    "personality": {
+      "trait": "трудолюбивый, спокойный, настороженный при знакомстве с чужаками",
+      "kind": 59,
+      "brave": 59,
+      "patience": 88,
+      "ambition": 59,
+      "social": 59,
+      "caution": 88,
+      "independent": 59,
+      "traditional": 59,
+      "diplomacy": 59
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Небольшой бурый кот с жёлтыми глазами",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 44,
+      "heal": 5,
+      "swim": 13,
+      "combat": 45.43,
+      "diplomacy": 59
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Дубок",
+        "role": "K",
+        "clan": 1,
+        "age": 3,
+        "estimated": true
+      },
+      {
+        "name": "Дубок",
+        "role": "A",
+        "clan": 1,
+        "age": 6,
+        "estimated": true
+      },
+      {
+        "name": "Дубравник",
+        "role": "W",
+        "clan": 1,
+        "age": 28,
+        "estimated": true
+      },
+      {
+        "name": "Дубравник",
+        "role": "W",
+        "clan": 1,
+        "age": 47,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "котёнок",
+      "подросток",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "wetfoot",
+    "names": [
+      "Гладкий"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#84878c",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Серый полосатый кот"
+    },
+    "personality": {
+      "trait": "дисциплинированный и практичный, регулярно участвует в обычной жизни племени",
+      "kind": 56,
+      "brave": 56,
+      "patience": 56,
+      "ambition": 56,
+      "social": 56,
+      "caution": 56,
+      "independent": 56,
+      "traditional": 88,
+      "diplomacy": 56
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Серый полосатый кот",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 57,
+      "heal": 5,
+      "swim": 13,
+      "combat": 43.120000000000005,
+      "diplomacy": 56
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Гладколап",
+        "role": "A",
+        "clan": 1,
+        "age": 9,
+        "estimated": true
+      },
+      {
+        "name": "Гладкий",
+        "role": "W",
+        "clan": 1,
+        "age": 14,
+        "estimated": true
+      },
+      {
+        "name": "Гладкий",
+        "role": "W",
+        "clan": 1,
+        "age": 34,
+        "estimated": true
+      },
+      {
+        "name": "Гладкий",
+        "role": "W",
+        "clan": 1,
+        "age": 53,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "подросток",
+      "взрослый",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "tallpoppy",
+    "names": [
+      "Алоцветик"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#b69877",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Светло-бурая полосатая кошка с длинными лапами"
+    },
+    "personality": {
+      "trait": "терпеливая, заботливая, независимая",
+      "kind": 88,
+      "brave": 53,
+      "patience": 88,
+      "ambition": 53,
+      "social": 53,
+      "caution": 53,
+      "independent": 88,
+      "traditional": 22,
+      "diplomacy": 53
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Светло-бурая полосатая кошка с длинными лапами",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 32,
+      "heal": 5,
+      "swim": 13,
+      "combat": 40.81,
+      "diplomacy": 53
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Алоцветик",
+        "role": "W",
+        "clan": 1,
+        "age": 24,
+        "estimated": true
+      },
+      {
+        "name": "Алоцветик",
+        "role": "W",
+        "clan": 1,
+        "age": 29,
+        "estimated": true
+      },
+      {
+        "name": "Алоцветик",
+        "role": "Q",
+        "clan": 1,
+        "age": 49,
+        "estimated": true
+      },
+      {
+        "name": "Алоцветик",
+        "role": "W",
+        "clan": 1,
+        "age": 68,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "dawncloud",
+    "names": [
+      "Темнобрюшка"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#8d684c",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 0.86,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Небольшая полосатая кошка"
+    },
+    "personality": {
+      "trait": "осторожная, ответственная, особенно внимательна к котятам",
+      "kind": 50,
+      "brave": 22,
+      "patience": 50,
+      "ambition": 50,
+      "social": 50,
+      "caution": 88,
+      "independent": 50,
+      "traditional": 50,
+      "diplomacy": 50
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Небольшая полосатая кошка",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 45,
+      "heal": 5,
+      "swim": 13,
+      "combat": 16.94,
+      "diplomacy": 50
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "byEra": [
+      {
+        "name": "Темнобрюшка",
+        "role": "Q",
+        "clan": 1,
+        "age": 26,
+        "estimated": true
+      },
+      {
+        "name": "Темнобрюшка",
+        "role": "Q",
+        "clan": 1,
+        "age": 31,
+        "estimated": true
+      },
+      null,
+      null
+    ],
+    "passed": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      null,
+      null
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "crookedstar",
+    "names": [
+      "Метеор"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#b69877",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#87c668",
+      "eye2": "#87c668",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1.13,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Большой светло-бурый полосатый кот с зелёными глазами и характерной асимметрией челюсти"
+    },
+    "personality": {
+      "trait": "выдержанный, ответственный, способен на сочувствие другим племенам, но прежде всего защищает своё",
+      "kind": 47,
+      "brave": 47,
+      "patience": 47,
+      "ambition": 47,
+      "social": 47,
+      "caution": 47,
+      "independent": 47,
+      "traditional": 47,
+      "diplomacy": 47
+    },
+    "knownRelations": [
+      {
+        "id": "silverstream",
+        "type": "child",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "oakheart",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Большой светло-бурый полосатый кот с зелёными глазами и характерной асимметрией челюсти",
+        "type": "identity"
+      },
+      {
+        "id": "silverstream",
+        "type": "child",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "oakheart",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 58,
+      "heal": 5,
+      "swim": 75,
+      "combat": 36.19,
+      "diplomacy": 47
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "byEra": [
+      {
+        "name": "Метеор",
+        "role": "L",
+        "clan": 2,
+        "age": 82,
+        "estimated": true
+      },
+      {
+        "name": "Метеор",
+        "role": "L",
+        "clan": 2,
+        "age": 87,
+        "estimated": true
+      },
+      null,
+      null
+    ],
+    "passed": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      null,
+      null
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "oakheart",
+    "names": [
+      "Жёлудь"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#db762d",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Рыжевато-бурый кот"
+    },
+    "personality": {
+      "trait": "уверенный, обаятельный, семейный, преданный своему племени",
+      "kind": 64,
+      "brave": 64,
+      "patience": 64,
+      "ambition": 64,
+      "social": 88,
+      "caution": 64,
+      "independent": 64,
+      "traditional": 64,
+      "diplomacy": 64
+    },
+    "knownRelations": [
+      {
+        "id": "mistyfoot",
+        "type": "child",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "stonefur",
+        "type": "child",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "crookedstar",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Рыжевато-бурый кот",
+        "type": "identity"
+      },
+      {
+        "id": "mistyfoot",
+        "type": "child",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "stonefur",
+        "type": "child",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "crookedstar",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 33,
+      "heal": 5,
+      "swim": 75,
+      "combat": 49.28,
+      "diplomacy": 64
+    },
+    "availabilityByEra": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "byEra": [
+      {
+        "name": "Жёлудь",
+        "role": "D",
+        "clan": 2,
+        "age": 81,
+        "estimated": true
+      },
+      null,
+      null,
+      null
+    ],
+    "passed": [
+      false,
+      true,
+      true,
+      true
+    ],
+    "category": [
+      "взрослый",
+      null,
+      null,
+      null
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "leopardstar",
+    "names": [
+      "Оцелотка",
+      "Пятнистая Звезда"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#deac51",
+      "second": "#37251e",
+      "pattern": 2,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Золотистая кошка с тёмным пятнистым рисунком шерсти и янтарными глазами"
+    },
+    "personality": {
+      "trait": "гордая, упрямая, амбициозная, ставит интересы речного племени на первое место",
+      "kind": 61,
+      "brave": 61,
+      "patience": 61,
+      "ambition": 88,
+      "social": 61,
+      "caution": 61,
+      "independent": 61,
+      "traditional": 61,
+      "diplomacy": 61
+    },
+    "knownRelations": [
+      {
+        "id": "mudfur",
+        "type": "parent",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Золотистая кошка с тёмным пятнистым рисунком шерсти и янтарными глазами",
+        "type": "identity"
+      },
+      {
+        "id": "mudfur",
+        "type": "parent",
+        "era": 0,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 46,
+      "heal": 5,
+      "swim": 75,
+      "combat": 46.97,
+      "diplomacy": 61
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Оцелотка",
+        "role": "W",
+        "clan": 2,
+        "age": 34,
+        "estimated": true
+      },
+      {
+        "name": "Оцелотка",
+        "role": "D",
+        "clan": 2,
+        "age": 39,
+        "estimated": true
+      },
+      {
+        "name": "Пятнистая Звезда",
+        "role": "L",
+        "clan": 2,
+        "age": 59,
+        "estimated": true
+      },
+      {
+        "name": "Пятнистая Звезда",
+        "role": "L",
+        "clan": 2,
+        "age": 78,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "mudfur",
+    "names": [
+      "Пачкун"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#b69877",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1.23,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Длинношёрстный светло-бурый кот"
+    },
+    "personality": {
+      "trait": "спокойный, опытный, терпеливый, предпочитает предотвращать конфликты",
+      "kind": 58,
+      "brave": 58,
+      "patience": 88,
+      "ambition": 58,
+      "social": 58,
+      "caution": 58,
+      "independent": 58,
+      "traditional": 58,
+      "diplomacy": 58
+    },
+    "knownRelations": [
+      {
+        "id": "leopardstar",
+        "type": "child",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Длинношёрстный светло-бурый кот",
+        "type": "identity"
+      },
+      {
+        "id": "leopardstar",
+        "type": "child",
+        "era": 0,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 59,
+      "heal": 85,
+      "swim": 75,
+      "combat": 44.660000000000004,
+      "diplomacy": 58
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Пачкун",
+        "role": "H",
+        "clan": 2,
+        "age": 71,
+        "estimated": true
+      },
+      {
+        "name": "Пачкун",
+        "role": "H",
+        "clan": 2,
+        "age": 76,
+        "estimated": true
+      },
+      {
+        "name": "Пачкун",
+        "role": "H",
+        "clan": 2,
+        "age": 96,
+        "estimated": true
+      },
+      {
+        "name": "Пачкун",
+        "role": "H",
+        "clan": 2,
+        "age": 115,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "старший",
+      "старший"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "silverstream",
+    "names": [
+      "Серебрянка"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#a6aeb4",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#63bde3",
+      "eye2": "#63bde3",
+      "ear": 1,
+      "tail": 1,
+      "build": 0.84,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Стройная серебристая полосатая кошка с голубыми глазами"
+    },
+    "personality": {
+      "trait": "независимая, отважная, иногда самоуверенная, заботится о близких",
+      "kind": 88,
+      "brave": 88,
+      "patience": 55,
+      "ambition": 55,
+      "social": 55,
+      "caution": 55,
+      "independent": 88,
+      "traditional": 22,
+      "diplomacy": 55
+    },
+    "knownRelations": [
+      {
+        "id": "crookedstar",
+        "type": "parent",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "stormfur",
+        "type": "child",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "feathertail",
+        "type": "child",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Стройная серебристая полосатая кошка с голубыми глазами",
+        "type": "identity"
+      },
+      {
+        "id": "crookedstar",
+        "type": "parent",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "stormfur",
+        "type": "child",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "feathertail",
+        "type": "child",
+        "era": 0,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 34,
+      "heal": 5,
+      "swim": 75,
+      "combat": 67.76,
+      "diplomacy": 55
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "byEra": [
+      {
+        "name": "Серебрянка",
+        "role": "W",
+        "clan": 2,
+        "age": 15,
+        "estimated": true
+      },
+      {
+        "name": "Серебрянка",
+        "role": "W",
+        "clan": 2,
+        "age": 20,
+        "estimated": true
+      },
+      null,
+      null
+    ],
+    "passed": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      null,
+      null
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "mistyfoot",
+    "names": [
+      "Невидимка"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#75859a",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#63bde3",
+      "eye2": "#63bde3",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Серо-голубая кошка с голубыми глазами"
+    },
+    "personality": {
+      "trait": "смелая, рассудительная, верная, способная помочь заслуживающим доверия чужакам",
+      "kind": 52,
+      "brave": 88,
+      "patience": 88,
+      "ambition": 52,
+      "social": 52,
+      "caution": 52,
+      "independent": 52,
+      "traditional": 52,
+      "diplomacy": 88
+    },
+    "knownRelations": [
+      {
+        "id": "bluestar",
+        "type": "parent",
+        "era": 0,
+        "hidden": true,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "oakheart",
+        "type": "parent",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "stonefur",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Серо-голубая кошка с голубыми глазами",
+        "type": "identity"
+      },
+      {
+        "id": "bluestar",
+        "type": "parent",
+        "era": 0,
+        "hidden": true
+      },
+      {
+        "id": "oakheart",
+        "type": "parent",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "stonefur",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 47,
+      "heal": 5,
+      "swim": 75,
+      "combat": 67.76,
+      "diplomacy": 88
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Невидимка",
+        "role": "W",
+        "clan": 2,
+        "age": 42,
+        "estimated": true
+      },
+      {
+        "name": "Невидимка",
+        "role": "W",
+        "clan": 2,
+        "age": 47,
+        "estimated": true
+      },
+      {
+        "name": "Невидимка",
+        "role": "W",
+        "clan": 2,
+        "age": 67,
+        "estimated": true
+      },
+      {
+        "name": "Невидимка",
+        "role": "D",
+        "clan": 2,
+        "age": 86,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "stonefur",
+    "names": [
+      "Камень"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#75859a",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#63bde3",
+      "eye2": "#63bde3",
+      "ear": 1,
+      "tail": 1,
+      "build": 1.18,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Мускулистый серо-голубой кот с голубыми глазами"
+    },
+    "personality": {
+      "trait": "честный, храбрый, верный своему племени и принципам",
+      "kind": 49,
+      "brave": 88,
+      "patience": 49,
+      "ambition": 49,
+      "social": 49,
+      "caution": 49,
+      "independent": 49,
+      "traditional": 49,
+      "diplomacy": 49
+    },
+    "knownRelations": [
+      {
+        "id": "bluestar",
+        "type": "parent",
+        "era": 0,
+        "hidden": true,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "oakheart",
+        "type": "parent",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "mistyfoot",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Мускулистый серо-голубой кот с голубыми глазами",
+        "type": "identity"
+      },
+      {
+        "id": "bluestar",
+        "type": "parent",
+        "era": 0,
+        "hidden": true
+      },
+      {
+        "id": "oakheart",
+        "type": "parent",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "mistyfoot",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 60,
+      "heal": 5,
+      "swim": 75,
+      "combat": 67.76,
+      "diplomacy": 49
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "byEra": [
+      {
+        "name": "Камень",
+        "role": "W",
+        "clan": 2,
+        "age": 42,
+        "estimated": true
+      },
+      {
+        "name": "Камень",
+        "role": "W",
+        "clan": 2,
+        "age": 47,
+        "estimated": true
+      },
+      {
+        "name": "Камень",
+        "role": "D",
+        "clan": 2,
+        "age": 67,
+        "estimated": true
+      },
+      null
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "взрослый",
+      null
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "blackclaw",
+    "names": [
+      "Чёрный Коготь"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#28262b",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Дымчато-чёрный кот"
+    },
+    "personality": {
+      "trait": "резкий, гордый, настороженный к соседям, защищает интересы своего племени",
+      "kind": 46,
+      "brave": 46,
+      "patience": 22,
+      "ambition": 88,
+      "social": 46,
+      "caution": 88,
+      "independent": 46,
+      "traditional": 46,
+      "diplomacy": 46
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Дымчато-чёрный кот",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 35,
+      "heal": 5,
+      "swim": 75,
+      "combat": 35.42,
+      "diplomacy": 46
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Чёрный Коготь",
+        "role": "W",
+        "clan": 2,
+        "age": 45,
+        "estimated": true
+      },
+      {
+        "name": "Чёрный Коготь",
+        "role": "W",
+        "clan": 2,
+        "age": 50,
+        "estimated": true
+      },
+      {
+        "name": "Чёрный Коготь",
+        "role": "W",
+        "clan": 2,
+        "age": 70,
+        "estimated": true
+      },
+      {
+        "name": "Чёрный Коготь",
+        "role": "W",
+        "clan": 2,
+        "age": 89,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "mosspelt",
+    "names": [
+      "Моховушка"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#8d684c",
+      "second": "#cd662c",
+      "pattern": 3,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Черепаховая кошка"
+    },
+    "personality": {
+      "trait": "терпеливая, мягкая, надёжная",
+      "kind": 88,
+      "brave": 63,
+      "patience": 88,
+      "ambition": 63,
+      "social": 63,
+      "caution": 63,
+      "independent": 63,
+      "traditional": 63,
+      "diplomacy": 63
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Черепаховая кошка",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 48,
+      "heal": 5,
+      "swim": 75,
+      "combat": 48.51,
+      "diplomacy": 63
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Моховушка",
+        "role": "W",
+        "clan": 2,
+        "age": 24,
+        "estimated": true
+      },
+      {
+        "name": "Моховушка",
+        "role": "W",
+        "clan": 2,
+        "age": 29,
+        "estimated": true
+      },
+      {
+        "name": "Моховушка",
+        "role": "Q",
+        "clan": 2,
+        "age": 49,
+        "estimated": true
+      },
+      {
+        "name": "Моховушка",
+        "role": "W",
+        "clan": 2,
+        "age": 68,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "stormfur",
+    "names": [
+      "Ураган"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#535357",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Тёмно-серый кот с янтарными глазами"
+    },
+    "personality": {
+      "trait": "серьёзный, верный, заботится о сестре",
+      "kind": 88,
+      "brave": 60,
+      "patience": 60,
+      "ambition": 60,
+      "social": 60,
+      "caution": 60,
+      "independent": 60,
+      "traditional": 60,
+      "diplomacy": 60
+    },
+    "knownRelations": [
+      {
+        "id": "graystripe",
+        "type": "parent",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "silverstream",
+        "type": "parent",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "feathertail",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Тёмно-серый кот с янтарными глазами",
+        "type": "identity"
+      },
+      {
+        "id": "graystripe",
+        "type": "parent",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "silverstream",
+        "type": "parent",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "feathertail",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 61,
+      "heal": 5,
+      "swim": 75,
+      "combat": 46.2,
+      "diplomacy": 60
+    },
+    "availabilityByEra": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "byEra": [
+      null,
+      null,
+      {
+        "name": "Ураган",
+        "role": "A",
+        "clan": 2,
+        "age": 11,
+        "estimated": true
+      },
+      {
+        "name": "Ураган",
+        "role": "W",
+        "clan": 2,
+        "age": 31,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      null,
+      null,
+      "подросток",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "feathertail",
+    "names": [
+      "Ласточка"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#a6aeb4",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#63bde3",
+      "eye2": "#63bde3",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Серебристая полосатая кошка с голубыми глазами"
+    },
+    "personality": {
+      "trait": "доброжелательная, отзывчивая, смелая",
+      "kind": 88,
+      "brave": 88,
+      "patience": 57,
+      "ambition": 57,
+      "social": 57,
+      "caution": 57,
+      "independent": 57,
+      "traditional": 57,
+      "diplomacy": 57
+    },
+    "knownRelations": [
+      {
+        "id": "graystripe",
+        "type": "parent",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "silverstream",
+        "type": "parent",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "stormfur",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Серебристая полосатая кошка с голубыми глазами",
+        "type": "identity"
+      },
+      {
+        "id": "graystripe",
+        "type": "parent",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "silverstream",
+        "type": "parent",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "stormfur",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 36,
+      "heal": 5,
+      "swim": 75,
+      "combat": 67.76,
+      "diplomacy": 57
+    },
+    "availabilityByEra": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "byEra": [
+      null,
+      null,
+      {
+        "name": "Ласточка",
+        "role": "A",
+        "clan": 2,
+        "age": 11,
+        "estimated": true
+      },
+      {
+        "name": "Ласточка",
+        "role": "W",
+        "clan": 2,
+        "age": 31,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      null,
+      null,
+      "подросток",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "shadepelt",
+    "names": [
+      "Тень"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#535357",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Тёмно-серая кошка"
+    },
+    "personality": {
+      "trait": "спокойная, внимательная, предана привычному укладу племени",
+      "kind": 54,
+      "brave": 54,
+      "patience": 88,
+      "ambition": 54,
+      "social": 54,
+      "caution": 54,
+      "independent": 54,
+      "traditional": 54,
+      "diplomacy": 54
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Тёмно-серая кошка",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 49,
+      "heal": 5,
+      "swim": 75,
+      "combat": 41.58,
+      "diplomacy": 54
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Тень",
+        "role": "A",
+        "clan": 2,
+        "age": 6,
+        "estimated": true
+      },
+      {
+        "name": "Тень",
+        "role": "A",
+        "clan": 2,
+        "age": 8,
+        "estimated": true
+      },
+      {
+        "name": "Тень",
+        "role": "W",
+        "clan": 2,
+        "age": 31,
+        "estimated": true
+      },
+      {
+        "name": "Тень",
+        "role": "W",
+        "clan": 2,
+        "age": 50,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "подросток",
+      "подросток",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "graypool",
+    "names": [
+      "Лужица"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#84878c",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Пожилая серая кошка с неоднородной шерстью"
+    },
+    "personality": {
+      "trait": "заботливая, хранит семейные воспоминания, осторожна с тайнами",
+      "kind": 88,
+      "brave": 22,
+      "patience": 51,
+      "ambition": 51,
+      "social": 51,
+      "caution": 88,
+      "independent": 51,
+      "traditional": 51,
+      "diplomacy": 51
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Пожилая серая кошка с неоднородной шерстью",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 62,
+      "heal": 5,
+      "swim": 75,
+      "combat": 16.94,
+      "diplomacy": 51
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "byEra": [
+      {
+        "name": "Лужица",
+        "role": "E",
+        "clan": 2,
+        "age": 84,
+        "estimated": true
+      },
+      {
+        "name": "Лужица",
+        "role": "E",
+        "clan": 2,
+        "age": 89,
+        "estimated": true
+      },
+      null,
+      null
+    ],
+    "passed": [
+      false,
+      false,
+      true,
+      true
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      null,
+      null
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "tallstar",
+    "names": [
+      "Звёздный Луч"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#28262b",
+      "second": "#eee8de",
+      "pattern": 4,
+      "belly": "#f3efe5",
+      "paws": "#f2ebe2",
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1.22,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Чёрно-белый кот с необычно длинным хвостом"
+    },
+    "personality": {
+      "trait": "мудрый, дипломатичный, дорожит друзьями и безопасностью племени, предпочитает мир ненужному конфликту",
+      "kind": 48,
+      "brave": 48,
+      "patience": 48,
+      "ambition": 48,
+      "social": 48,
+      "caution": 48,
+      "independent": 48,
+      "traditional": 48,
+      "diplomacy": 96
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Чёрно-белый кот с необычно длинным хвостом",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 37,
+      "heal": 5,
+      "swim": 13,
+      "combat": 36.96,
+      "diplomacy": 96
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Звёздный Луч",
+        "role": "L",
+        "clan": 3,
+        "age": 82,
+        "estimated": true
+      },
+      {
+        "name": "Звёздный Луч",
+        "role": "L",
+        "clan": 3,
+        "age": 87,
+        "estimated": true
+      },
+      {
+        "name": "Звёздный Луч",
+        "role": "L",
+        "clan": 3,
+        "age": 107,
+        "estimated": true
+      },
+      {
+        "name": "Звёздный Луч",
+        "role": "L",
+        "clan": 3,
+        "age": 126,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "старший",
+      "старший"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "deadfoot",
+    "names": [
+      "Колченогий"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#28262b",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Чёрный кот с особенностью передней лапы, влияющей на походку"
+    },
+    "personality": {
+      "trait": "стойкий, ответственный, уверенный, опытный помощник предводителя",
+      "kind": 45,
+      "brave": 45,
+      "patience": 45,
+      "ambition": 45,
+      "social": 45,
+      "caution": 45,
+      "independent": 45,
+      "traditional": 45,
+      "diplomacy": 45
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Чёрный кот с особенностью передней лапы, влияющей на походку",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 50,
+      "heal": 5,
+      "swim": 13,
+      "combat": 34.65,
+      "diplomacy": 45
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "byEra": [
+      {
+        "name": "Колченогий",
+        "role": "D",
+        "clan": 3,
+        "age": 45,
+        "estimated": true
+      },
+      {
+        "name": "Колченогий",
+        "role": "D",
+        "clan": 3,
+        "age": 50,
+        "estimated": true
+      },
+      {
+        "name": "Колченогий",
+        "role": "D",
+        "clan": 3,
+        "age": 70,
+        "estimated": true
+      },
+      null
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "взрослый",
+      null
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "barkface",
+    "names": [
+      "Корявый"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#8d684c",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 0.61,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Бурый кот с коротким хвостом"
+    },
+    "personality": {
+      "trait": "опытный, внимательный, рассудительный",
+      "kind": 62,
+      "brave": 62,
+      "patience": 88,
+      "ambition": 62,
+      "social": 62,
+      "caution": 62,
+      "independent": 62,
+      "traditional": 62,
+      "diplomacy": 88
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Бурый кот с коротким хвостом",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 63,
+      "heal": 85,
+      "swim": 13,
+      "combat": 47.74,
+      "diplomacy": 88
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Корявый",
+        "role": "H",
+        "clan": 3,
+        "age": 80,
+        "estimated": true
+      },
+      {
+        "name": "Корявый",
+        "role": "H",
+        "clan": 3,
+        "age": 85,
+        "estimated": true
+      },
+      {
+        "name": "Корявый",
+        "role": "H",
+        "clan": 3,
+        "age": 105,
+        "estimated": true
+      },
+      {
+        "name": "Корявый",
+        "role": "H",
+        "clan": 3,
+        "age": 124,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "старший",
+      "старший"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "onewhisker",
+    "names": [
+      "Одноус"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#8d684c",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Бурый полосатый кот"
+    },
+    "personality": {
+      "trait": "в старом лесу дружелюбный и сравнительно открытый к чужакам, особенно к огнегриву",
+      "kind": 88,
+      "brave": 59,
+      "patience": 59,
+      "ambition": 59,
+      "social": 88,
+      "caution": 59,
+      "independent": 59,
+      "traditional": 59,
+      "diplomacy": 59
+    },
+    "knownRelations": [
+      {
+        "id": "firestar",
+        "type": "friend",
+        "era": 1,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Бурый полосатый кот",
+        "type": "identity"
+      },
+      {
+        "id": "firestar",
+        "type": "friend",
+        "era": 1,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 38,
+      "heal": 5,
+      "swim": 13,
+      "combat": 45.43,
+      "diplomacy": 59
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Одноус",
+        "role": "W",
+        "clan": 3,
+        "age": 16,
+        "estimated": true
+      },
+      {
+        "name": "Одноус",
+        "role": "W",
+        "clan": 3,
+        "age": 21,
+        "estimated": true
+      },
+      {
+        "name": "Одноус",
+        "role": "W",
+        "clan": 3,
+        "age": 41,
+        "estimated": true
+      },
+      {
+        "name": "Одноус",
+        "role": "W",
+        "clan": 3,
+        "age": 60,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "mudclaw",
+    "names": [
+      "Чернохват"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#573a29",
+      "second": "#37251e",
+      "pattern": 2,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Тёмно-бурый кот с пятнисто-полосатым рисунком шерсти"
+    },
+    "personality": {
+      "trait": "принципиальный, честолюбивый, вспыльчивый, насторожен к чужим племенам",
+      "kind": 56,
+      "brave": 56,
+      "patience": 22,
+      "ambition": 88,
+      "social": 56,
+      "caution": 88,
+      "independent": 56,
+      "traditional": 56,
+      "diplomacy": 56
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Тёмно-бурый кот с пятнисто-полосатым рисунком шерсти",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 51,
+      "heal": 5,
+      "swim": 13,
+      "combat": 43.120000000000005,
+      "diplomacy": 56
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Чернохват",
+        "role": "W",
+        "clan": 3,
+        "age": 36,
+        "estimated": true
+      },
+      {
+        "name": "Чернохват",
+        "role": "W",
+        "clan": 3,
+        "age": 41,
+        "estimated": true
+      },
+      {
+        "name": "Чернохват",
+        "role": "W",
+        "clan": 3,
+        "age": 61,
+        "estimated": true
+      },
+      {
+        "name": "Чернохват",
+        "role": "D",
+        "clan": 3,
+        "age": 80,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "morningflower",
+    "names": [
+      "Росинка"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#8d684c",
+      "second": "#cd662c",
+      "pattern": 3,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Черепаховая кошка"
+    },
+    "personality": {
+      "trait": "заботливая мать, привязана к семье",
+      "kind": 88,
+      "brave": 53,
+      "patience": 53,
+      "ambition": 53,
+      "social": 53,
+      "caution": 53,
+      "independent": 53,
+      "traditional": 53,
+      "diplomacy": 53
+    },
+    "knownRelations": [
+      {
+        "id": "gorsepaw",
+        "type": "child",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Черепаховая кошка",
+        "type": "identity"
+      },
+      {
+        "id": "gorsepaw",
+        "type": "child",
+        "era": 0,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 64,
+      "heal": 5,
+      "swim": 13,
+      "combat": 40.81,
+      "diplomacy": 53
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Росинка",
+        "role": "W",
+        "clan": 3,
+        "age": 24,
+        "estimated": true
+      },
+      {
+        "name": "Росинка",
+        "role": "Q",
+        "clan": 3,
+        "age": 29,
+        "estimated": true
+      },
+      {
+        "name": "Росинка",
+        "role": "W",
+        "clan": 3,
+        "age": 49,
+        "estimated": true
+      },
+      {
+        "name": "Росинка",
+        "role": "W",
+        "clan": 3,
+        "age": 68,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "ashfoot",
+    "names": [
+      "Хмуролика"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#84878c",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Серая кошка"
+    },
+    "personality": {
+      "trait": "рассудительная, заботливая, стойкая",
+      "kind": 88,
+      "brave": 50,
+      "patience": 88,
+      "ambition": 50,
+      "social": 50,
+      "caution": 50,
+      "independent": 50,
+      "traditional": 50,
+      "diplomacy": 88
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Серая кошка",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 39,
+      "heal": 5,
+      "swim": 13,
+      "combat": 38.5,
+      "diplomacy": 88
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Хмуролика",
+        "role": "Q",
+        "clan": 3,
+        "age": 36,
+        "estimated": true
+      },
+      {
+        "name": "Хмуролика",
+        "role": "Q",
+        "clan": 3,
+        "age": 41,
+        "estimated": true
+      },
+      {
+        "name": "Хмуролика",
+        "role": "W",
+        "clan": 3,
+        "age": 61,
+        "estimated": true
+      },
+      {
+        "name": "Хмуролика",
+        "role": "W",
+        "clan": 3,
+        "age": 80,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "tornear",
+    "names": [
+      "Карноух"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#8d684c",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 0.75,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Полосатый кот с характерным повреждением уха"
+    },
+    "personality": {
+      "trait": "осторожный, дисциплинированный, опытный патрульный.",
+      "kind": 47,
+      "brave": 22,
+      "patience": 47,
+      "ambition": 47,
+      "social": 47,
+      "caution": 88,
+      "independent": 47,
+      "traditional": 88,
+      "diplomacy": 47
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Полосатый кот с характерным повреждением уха",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 52,
+      "heal": 5,
+      "swim": 13,
+      "combat": 16.94,
+      "diplomacy": 47
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Карноух",
+        "role": "W",
+        "clan": 3,
+        "age": 32,
+        "estimated": true
+      },
+      {
+        "name": "Карноух",
+        "role": "W",
+        "clan": 3,
+        "age": 37,
+        "estimated": true
+      },
+      {
+        "name": "Карноух",
+        "role": "W",
+        "clan": 3,
+        "age": 57,
+        "estimated": true
+      },
+      {
+        "name": "Карноух",
+        "role": "W",
+        "clan": 3,
+        "age": 76,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "webfoot",
+    "names": [
+      "Паутинка",
+      "Паутинник"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#535357",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Тёмно-серый полосатый кот"
+    },
+    "personality": {
+      "trait": "серьёзный, деятельный, гордится своим племенем",
+      "kind": 64,
+      "brave": 64,
+      "patience": 64,
+      "ambition": 88,
+      "social": 64,
+      "caution": 64,
+      "independent": 64,
+      "traditional": 64,
+      "diplomacy": 64
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Тёмно-серый полосатый кот",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 65,
+      "heal": 5,
+      "swim": 13,
+      "combat": 49.28,
+      "diplomacy": 64
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Паутинка",
+        "role": "A",
+        "clan": 3,
+        "age": 6,
+        "estimated": true
+      },
+      {
+        "name": "Паутинка",
+        "role": "A",
+        "clan": 3,
+        "age": 8,
+        "estimated": true
+      },
+      {
+        "name": "Паутинник",
+        "role": "W",
+        "clan": 3,
+        "age": 31,
+        "estimated": true
+      },
+      {
+        "name": "Паутинник",
+        "role": "W",
+        "clan": 3,
+        "age": 50,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "подросток",
+      "подросток",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "whitetail",
+    "names": [
+      "Белянка",
+      "Белогрудка"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#f3efe8",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#87c668",
+      "eye2": "#87c668",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 0.86,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Небольшая белая кошка с зелёными глазами"
+    },
+    "personality": {
+      "trait": "спокойная, внимательная, дружелюбная с близкими",
+      "kind": 88,
+      "brave": 61,
+      "patience": 88,
+      "ambition": 61,
+      "social": 88,
+      "caution": 61,
+      "independent": 61,
+      "traditional": 61,
+      "diplomacy": 61
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Небольшая белая кошка с зелёными глазами",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 40,
+      "heal": 5,
+      "swim": 13,
+      "combat": 46.97,
+      "diplomacy": 61
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Белянка",
+        "role": "A",
+        "clan": 3,
+        "age": 7,
+        "estimated": true
+      },
+      {
+        "name": "Белянка",
+        "role": "A",
+        "clan": 3,
+        "age": 9,
+        "estimated": true
+      },
+      {
+        "name": "Белогрудка",
+        "role": "W",
+        "clan": 3,
+        "age": 32,
+        "estimated": true
+      },
+      {
+        "name": "Белогрудка",
+        "role": "W",
+        "clan": 3,
+        "age": 51,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "подросток",
+      "подросток",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "runningbrook",
+    "names": [
+      "Быстринка"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#a6aeb4",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Светло-серая полосатая кошка"
+    },
+    "personality": {
+      "trait": "энергичная, любознательная, любит простор пустошей",
+      "kind": 58,
+      "brave": 58,
+      "patience": 58,
+      "ambition": 58,
+      "social": 58,
+      "caution": 58,
+      "independent": 58,
+      "traditional": 58,
+      "diplomacy": 58
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Светло-серая полосатая кошка",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 53,
+      "heal": 5,
+      "swim": 13,
+      "combat": 44.660000000000004,
+      "diplomacy": 58
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Быстринка",
+        "role": "A",
+        "clan": 3,
+        "age": 6,
+        "estimated": true
+      },
+      {
+        "name": "Быстринка",
+        "role": "A",
+        "clan": 3,
+        "age": 8,
+        "estimated": true
+      },
+      {
+        "name": "Быстринка",
+        "role": "W",
+        "clan": 3,
+        "age": 31,
+        "estimated": true
+      },
+      {
+        "name": "Быстринка",
+        "role": "W",
+        "clan": 3,
+        "age": 50,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "подросток",
+      "подросток",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "gorsepaw",
+    "names": [
+      "Колючка"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#8d684c",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": null,
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Молодой кот, сын Росинки"
+    },
+    "personality": {
+      "trait": "общительный, любознательный, хочет стать надёжным воителем",
+      "kind": 55,
+      "brave": 55,
+      "patience": 55,
+      "ambition": 55,
+      "social": 88,
+      "caution": 55,
+      "independent": 55,
+      "traditional": 55,
+      "diplomacy": 55
+    },
+    "knownRelations": [
+      {
+        "id": "morningflower",
+        "type": "parent",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Молодой кот, сын Росинки",
+        "type": "identity"
+      },
+      {
+        "id": "morningflower",
+        "type": "parent",
+        "era": 0,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 66,
+      "heal": 5,
+      "swim": 13,
+      "combat": 42.35,
+      "diplomacy": 55
+    },
+    "availabilityByEra": [
+      false,
+      true,
+      true,
+      false
+    ],
+    "byEra": [
+      null,
+      {
+        "name": "Колючка",
+        "role": "K",
+        "clan": 3,
+        "age": 2,
+        "estimated": true
+      },
+      {
+        "name": "Колючка",
+        "role": "A",
+        "clan": 3,
+        "age": 6,
+        "estimated": true
+      },
+      null
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "category": [
+      null,
+      "котёнок",
+      "подросток",
+      null
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "barley",
+    "names": [
+      "Ячмень"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#28262b",
+      "second": "#eee8de",
+      "pattern": 4,
+      "belly": "#f3efe5",
+      "paws": "#f2ebe2",
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Чёрно-белый кот"
+    },
+    "personality": {
+      "trait": "спокойный, гостеприимный, самостоятельный, ценит безопасность и мирную жизнь",
+      "kind": 52,
+      "brave": 52,
+      "patience": 88,
+      "ambition": 52,
+      "social": 88,
+      "caution": 52,
+      "independent": 88,
+      "traditional": 52,
+      "diplomacy": 52
+    },
+    "knownRelations": [
+      {
+        "id": "ravenpaw",
+        "type": "friend",
+        "era": 1,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Чёрно-белый кот",
+        "type": "identity"
+      },
+      {
+        "id": "ravenpaw",
+        "type": "friend",
+        "era": 1,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 41,
+      "heal": 5,
+      "swim": 13,
+      "combat": 40.04,
+      "diplomacy": 52
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Ячмень",
+        "role": "O",
+        "clan": 4,
+        "age": 43,
+        "estimated": true
+      },
+      {
+        "name": "Ячмень",
+        "role": "O",
+        "clan": 4,
+        "age": 48,
+        "estimated": true
+      },
+      {
+        "name": "Ячмень",
+        "role": "O",
+        "clan": 4,
+        "age": 68,
+        "estimated": true
+      },
+      {
+        "name": "Ячмень",
+        "role": "O",
+        "clan": 4,
+        "age": 87,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "smudge",
+    "names": [
+      "Чумазик"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#28262b",
+      "second": "#eee8de",
+      "pattern": 4,
+      "belly": "#f3efe5",
+      "paws": "#f2ebe2",
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1.18,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Пухлый чёрно-белый домашний кот"
+    },
+    "personality": {
+      "trait": "добродушный, дружелюбный, предпочитает комфорт и привычную территорию",
+      "kind": 88,
+      "brave": 49,
+      "patience": 49,
+      "ambition": 49,
+      "social": 88,
+      "caution": 49,
+      "independent": 49,
+      "traditional": 49,
+      "diplomacy": 49
+    },
+    "knownRelations": [
+      {
+        "id": "firestar",
+        "type": "friend",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Пухлый чёрно-белый домашний кот",
+        "type": "identity"
+      },
+      {
+        "id": "firestar",
+        "type": "friend",
+        "era": 0,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 54,
+      "heal": 5,
+      "swim": 13,
+      "combat": 37.730000000000004,
+      "diplomacy": 49
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Чумазик",
+        "role": "P",
+        "clan": 5,
+        "age": 6,
+        "estimated": true
+      },
+      {
+        "name": "Чумазик",
+        "role": "P",
+        "clan": 5,
+        "age": 11,
+        "estimated": true
+      },
+      {
+        "name": "Чумазик",
+        "role": "P",
+        "clan": 5,
+        "age": 31,
+        "estimated": true
+      },
+      {
+        "name": "Чумазик",
+        "role": "P",
+        "clan": 5,
+        "age": 50,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "подросток",
+      "подросток",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "princess",
+    "names": [
+      "Принцесса"
+    ],
+    "sex": "Кошка",
+    "appearance": {
+      "coat": "#b69877",
+      "second": "#37251e",
+      "pattern": 1,
+      "belly": "#f3efe5",
+      "paws": "#f2ebe2",
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 1,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Светло-бурая полосатая кошка с белой грудью и лапами"
+    },
+    "personality": {
+      "trait": "ласковая, любопытная, ценит семейные связи",
+      "kind": 88,
+      "brave": 46,
+      "patience": 46,
+      "ambition": 46,
+      "social": 46,
+      "caution": 46,
+      "independent": 46,
+      "traditional": 46,
+      "diplomacy": 46
+    },
+    "knownRelations": [
+      {
+        "id": "cloudtail",
+        "type": "child",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      },
+      {
+        "id": "firestar",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false,
+        "trust": 72,
+        "respect": 60,
+        "affection": 73
+      }
+    ],
+    "initialMemories": [
+      {
+        "text": "Светло-бурая полосатая кошка с белой грудью и лапами",
+        "type": "identity"
+      },
+      {
+        "id": "cloudtail",
+        "type": "child",
+        "era": 0,
+        "hidden": false
+      },
+      {
+        "id": "firestar",
+        "type": "sibling",
+        "era": 0,
+        "hidden": false
+      }
+    ],
+    "skillProfile": {
+      "hunt": 67,
+      "heal": 5,
+      "swim": 13,
+      "combat": 35.42,
+      "diplomacy": 46
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "byEra": [
+      {
+        "name": "Принцесса",
+        "role": "P",
+        "clan": 5,
+        "age": 5,
+        "estimated": true
+      },
+      {
+        "name": "Принцесса",
+        "role": "P",
+        "clan": 5,
+        "age": 10,
+        "estimated": true
+      },
+      {
+        "name": "Принцесса",
+        "role": "P",
+        "clan": 5,
+        "age": 30,
+        "estimated": true
+      },
+      {
+        "name": "Принцесса",
+        "role": "P",
+        "clan": 5,
+        "age": 49,
+        "estimated": true
+      }
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "category": [
+      "котёнок",
+      "подросток",
+      "взрослый",
+      "взрослый"
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "scourge",
+    "names": [
+      "Крошка",
+      "Бич"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#28262b",
+      "second": "#37251e",
+      "pattern": 0,
+      "belly": null,
+      "paws": "#f2ebe2",
+      "face": null,
+      "tailColor": null,
+      "eye": "#63bde3",
+      "eye2": "#63bde3",
+      "ear": 1,
+      "tail": 1,
+      "build": 1,
+      "size": 0.86,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Маленький чёрный кот с белой передней лапой и голубыми глазами"
+    },
+    "personality": {
+      "trait": "холодный, недоверчивый, расчётливый, стремится к независимости и власти",
+      "kind": 22,
+      "brave": 63,
+      "patience": 63,
+      "ambition": 88,
+      "social": 22,
+      "caution": 63,
+      "independent": 88,
+      "traditional": 22,
+      "diplomacy": 22
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Маленький чёрный кот с белой передней лапой и голубыми глазами",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 42,
+      "heal": 5,
+      "swim": 13,
+      "combat": 48.51,
+      "diplomacy": 22
+    },
+    "availabilityByEra": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "byEra": [
+      {
+        "name": "Бич",
+        "role": "O",
+        "clan": 4,
+        "age": 55,
+        "estimated": true
+      },
+      {
+        "name": "Бич",
+        "role": "O",
+        "clan": 4,
+        "age": 60,
+        "estimated": true
+      },
+      {
+        "name": "Бич",
+        "role": "B",
+        "clan": 6,
+        "age": 80,
+        "estimated": true
+      },
+      null
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "category": [
+      "взрослый",
+      "взрослый",
+      "взрослый",
+      null
+    ],
+    "gameplay_assumption": true
+  },
+  {
+    "id": "bone",
+    "names": [
+      "Костяк"
+    ],
+    "sex": "Кот",
+    "appearance": {
+      "coat": "#28262b",
+      "second": "#eee8de",
+      "pattern": 4,
+      "belly": "#f3efe5",
+      "paws": "#f2ebe2",
+      "face": null,
+      "tailColor": null,
+      "eye": "#e4a13e",
+      "eye2": "#e4a13e",
+      "ear": 1,
+      "tail": 1,
+      "build": 1.18,
+      "size": 1.13,
+      "hair": 1,
+      "fluff": 1,
+      "muzzle": 1,
+      "detail": "Массивный чёрно-белый кот"
+    },
+    "personality": {
+      "trait": "суровый, самоуверенный, дисциплинированный сторонник бича",
+      "kind": 22,
+      "brave": 60,
+      "patience": 60,
+      "ambition": 60,
+      "social": 60,
+      "caution": 60,
+      "independent": 60,
+      "traditional": 88,
+      "diplomacy": 22
+    },
+    "knownRelations": [],
+    "initialMemories": [
+      {
+        "text": "Массивный чёрно-белый кот",
+        "type": "identity"
+      }
+    ],
+    "skillProfile": {
+      "hunt": 55,
+      "heal": 5,
+      "swim": 13,
+      "combat": 46.2,
+      "diplomacy": 22
+    },
+    "availabilityByEra": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "byEra": [
+      null,
+      null,
+      {
+        "name": "Костяк",
+        "role": "B",
+        "clan": 6,
+        "age": 55,
+        "estimated": true
+      },
+      null
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "category": [
+      null,
+      null,
+      "взрослый",
+      null
+    ],
+    "gameplay_assumption": true
+  }
+]
